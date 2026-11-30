@@ -334,6 +334,11 @@ const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
   '10/21_1': { cc: 865, label: 'トライアンフ英国公式サイトの2008年モデル Speedmaster 諸元（2008年12月・2011年8月の保存版）・空冷 DOHC 並列2気筒・90.0×68.0mm。2026-11-26 確認。出典カタログでは 2005〜2015年式 865cc、2003〜2004年式 790cc（790cc は公式では未確認）' },
   // web.archive.org/web/20190924000050/https://www.triumphmotorcycles.jp/bikes/classic/bonneville-speedmaster/specification「Bonneville Speedmaster スペック タイプ 水冷SOHC並列2気筒 8バルブ270°クランク 排気量 1200 cc ボア 97.6 mm ストローク 80 mm」（出典 1200）
   '10/999_1': { cc: 1200, label: 'トライアンフ ジャパン公式の Bonneville Speedmaster スペック（2019年9月の公式ページ保存版）・水冷 SOHC 並列2気筒・97.6×80mm。2026-11-26 確認' },
+  // Sprint SPORT900（Sprint Sports）：トライアンフ英国公式 1998年の車種ページの諸元（Wayback 保存版・2026-11-30 確認）
+  // web.archive.org/web/19980703134112/http://www.triumph.co.uk:80/models/sps_spec.htm「Sprint Sports Specification Engine Type Liquid-cooled, DOHC,
+  // in-line 3 cylinder Capacity 885cc Bore/Stroke 76 x 65mm Compression Ratio 10.6 : 1 Fuel System 3 x 36mm flat side CV」（1998/4/15 保存版も同じ）。
+  // 出典カタログは排気量 865 だが、同じページの内径×行程 76×65mm・圧縮比 10.6・キャブレターは公式と一致し、計算値も 884.6cc
+  '10/22_2': { cc: 885, label: 'トライアンフ英国公式サイトの Sprint Sports 諸元（1998年の公式ページ保存版）・水冷 DOHC 並列3気筒・76×65mm。2026-11-30 確認。出典カタログでは 865cc' },
   '10/31_3': { cc: 900, label: '現行モデル。トライアンフ公式の主要諸元（84.6×80mm）。2026-11-25 確認。出典カタログでは 2017〜2026年式 899cc、2005〜2014年式 865cc、2002〜2004年式 790cc（旧年式は公式では未確認）' },
   // /bikes/classic/speed-400/specification ・ /scrambler-400-x/specification 「398.15 cc・89.0×64.0」（出典 398）
   '10/999_52': { cc: 398.15, label: 'トライアンフ公式の主要諸元。2026-11-03 確認' },
@@ -359,6 +364,10 @@ const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
   // 2026-11-23: 旧輸入元サイト KTM ジャパン（ktm-japan.co.jp/lineup/model/<車種>）の保存版（Wayback）の主要諸元。
   // 出典カタログは年式間の差が3%未満で同じ値扱いになり、新しい年式の値だけが出ていた
   // /250duke（2016/3/15・2017/1/30 取得）「総排気量 248.8cc・72✕61.1㎜」。出典は 2015〜2022年式 248.8・2024/2026年式 249.0（11/6 の公式照合では 2027年式 249.07＝2024/2026年式は公式未確認）
+  // 1190 RC8：KTM ジャパン公式 製品ページの主要諸元（Wayback 保存版・2026-11-30 確認）
+  // www.ktm-japan.co.jp/2008/models/rc8/rc8.html（2008/4/16）・/2008/models/superbike/rc8.html（2008/4/10）「総排気量 1148cc 内径×行程 103×69mm」
+  // /2009/models/superbike/1190rc8.html（2009/4/1）「総排気量 1149cc 内径×行程 103×69mm」。出典カタログは 2008〜2010年式とも 1148cc
+  '33/2_1': { cc: 1148, label: '2008年式。KTM ジャパン公式の主要諸元（2008年モデルの製品ページ保存版）・103×69mm。2009年モデルは公式で 1149cc（同じ 103×69mm）。2010年式は公式では未確認（出典カタログでは 2008〜2010年式 1148cc）。2026-11-30 確認' },
   '33/25_10': { cc: 248.8, label: 'KTM ジャパン公式の主要諸元（2016・2017年の製品ページ保存版）・72×61.1mm。2026-11-23 確認。出典カタログでは 2024・2026年式 249cc（公式では未確認）' },
   // /125duke（2015/11/27・2016/12/19 取得）「総排気量 124.7cc・58×47.2㎜」。出典は 2011〜2022年式 124.7・2024/2026年式 124.9（2024年式は 11/6 に KTM 公式で 124.9 を確認）
   '33/25_5': { cc: 124.9, label: '2024年式。KTM 公式サイトの主要諸元。2026-11-06 確認。2011〜2022年式（出典カタログ）は KTM ジャパン公式（2015・2016年の製品ページ保存版）で 124.7cc・58×47.2mm' },
