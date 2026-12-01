@@ -1,6 +1,6 @@
 /**
  * メーカー一覧に載せる公式情報。公式ページを開いて確認したものだけを書く（確認日つき）。
- * 国内公式が確認できないメーカー（例: ビューエル）は載せない。
+ * 国内公式がないメーカー（ビューエル）は、本国の公式サイト（当時のものは Internet Archive の保存版）で確認できた事実だけを載せる。
  */
 export type MakerFact = { label: string; value: string; sourceName: string; sourceUrl: string; checkedAt: string }
 export type MakerFacts = { heading: string; rows: MakerFact[]; notes: string[] }
@@ -8,6 +8,10 @@ export type MakerFacts = { heading: string; rows: MakerFact[]; notes: string[] }
 const PGJ_ABOUT = 'https://www.piaggio.co.jp/aboutus.html'
 const PGJ_TOP = 'https://www.piaggio.co.jp/'
 const CHECKED = '2026-11-04'
+
+const BUELL_2009 = 'https://web.archive.org/web/20091018045451/http://www.buell.com/en_us/company/news/detail.asp?news_id=1497'
+const BUELL_2009_NAME = 'Buell 公式 buell.com ニュース（2009年10月15日・保存版）'
+const B_CHECKED = '2026-12-01'
 
 export const MAKER_FACTS: Record<string, MakerFacts> = {
   ピアジオ: {
@@ -68,6 +72,86 @@ export const MAKER_FACTS: Record<string, MakerFacts> = {
       '※上の一覧の CHIAO チャオの年式は特定しておりません。Ciao 9T の諸元は1967年のモデルの値です。',
       '※「ピアジオ」は出典カタログの表記、「ピアッジオ」は輸入元の表記です。',
       '※現行の取扱い車種は、公式サイトまたは正規販売店にてご確認ください。',
+    ],
+  },
+  ビューエル: {
+    heading: 'ビューエルの公式情報（本国の公式サイトで確認）',
+    rows: [
+      {
+        label: '創業',
+        value: '1983年、エリック・ビューエル（Erik Buell）が創業（Buell Motorcycle Company。米国ウィスコンシン州イーストトロイ）',
+        sourceName: BUELL_2009_NAME,
+        sourceUrl: BUELL_2009,
+        checkedAt: B_CHECKED,
+      },
+      {
+        label: 'ハーレーダビッドソンとの関係',
+        value: '1998年から Harley-Davidson, Inc. の完全子会社',
+        sourceName: BUELL_2009_NAME,
+        sourceUrl: BUELL_2009,
+        checkedAt: B_CHECKED,
+      },
+      {
+        label: 'ブランドの終了',
+        value: '2009年10月15日、Harley-Davidson, Inc. が Buell の製品ラインの終了を発表。生産は同年10月30日までに終える予定と案内',
+        sourceName: BUELL_2009_NAME,
+        sourceUrl: BUELL_2009,
+        checkedAt: B_CHECKED,
+      },
+      {
+        label: '生産台数',
+        value: '創業から2009年10月の発表時点までに13万5,000台超',
+        sourceName: BUELL_2009_NAME,
+        sourceUrl: BUELL_2009,
+        checkedAt: B_CHECKED,
+      },
+      {
+        label: '終了発表時の部品・保証の案内',
+        value: 'ハーレーダビッドソンが販売店を通じて補修部品とサービスを提供し、保証も通常どおり続けると案内（2009年10月15日時点）',
+        sourceName: BUELL_2009_NAME,
+        sourceUrl: BUELL_2009,
+        checkedAt: B_CHECKED,
+      },
+      {
+        label: 'Firebolt XB12R（2009年モデル）の諸元',
+        value: '空冷・油冷・ファン冷却の4ストローク45度Vツイン（Thunderstorm）。内径88.90mm×行程96.82mm、排気量1203cc、圧縮比10.0:1、49mm DDFI III 燃料噴射。103HP／6,800rpm、113.9N·m／6,500rpm（北米 SAE J607）',
+        sourceName: 'Buell 公式 2009 Firebolt XB12R Specifications（保存版 2009年9月22日）',
+        sourceUrl: 'https://web.archive.org/web/20090922221144/http://www.buell.com/en_us/bikes/2009/XB12R/specifications.asp',
+        checkedAt: B_CHECKED,
+      },
+      {
+        label: 'Lightning X1（2000年モデル）の諸元',
+        value: '空冷4ストローク45度Vツイン。排気量1203cc、内径88.8mm×行程96.8mm、圧縮比10:1、DDFI 燃料噴射。101hp／6,000rpm、乾燥重量199.6kg、燃料タンク15.8L',
+        sourceName: 'Buell 公式 2000 Lightning X1 Specifications（保存版 2000年6月19日）',
+        sourceUrl: 'https://web.archive.org/web/20000619144606/http://www.buell.com/00x1/specs.html',
+        checkedAt: B_CHECKED,
+      },
+      {
+        label: 'Thunderbolt S3（2000年モデル）の諸元',
+        value: '空冷4ストローク45度Vツイン。排気量1203cc、内径88.8mm×行程96.8mm、圧縮比10:1、DDFI 燃料噴射。101hp／6,000rpm、乾燥重量204.1kg、燃料タンク20.4L',
+        sourceName: 'Buell 公式 2000 Thunderbolt S3 Specifications（保存版 2000年6月6日）',
+        sourceUrl: 'https://web.archive.org/web/20000606035445/http://buell.com/00s3/specs.html',
+        checkedAt: B_CHECKED,
+      },
+      {
+        label: 'Lightning S1（1997年モデル）の諸元',
+        value: '空冷4ストローク45度Vツイン（OHV・1気筒2バルブ）。排気量1203cc、40mm ケーヒン CV キャブレター。91hp／5,800rpm、乾燥重量192.78kg',
+        sourceName: 'Buell 公式 1997 S1 Lightning Specifications（保存版 2000年5月20日）',
+        sourceUrl: 'https://web.archive.org/web/20000520061740/http://www.buell.com/s1/specs.html',
+        checkedAt: B_CHECKED,
+      },
+      {
+        label: '現在の Buell Motorcycle Co. の販売国',
+        value: '公式サイトの Global Distribution ページは、米国外の販売国をカナダと英国と案内しています（日本の記載はありません）',
+        sourceName: 'Buell Motorcycle Co. Global Distribution',
+        sourceUrl: 'https://www.buellmotorcycle.com/global',
+        checkedAt: B_CHECKED,
+      },
+    ],
+    notes: [
+      '※1983〜2009年の Buell Motorcycle Company の情報は、当時の公式サイト buell.com の保存版（Internet Archive）で確認しています。',
+      '※上の一覧の車種の年式は特定しておりません。諸元は各ページに記載された年式のモデルの値です。',
+      '※国内の正規輸入元は確認できていません。部品・整備の現在の対応は、販売店にご確認ください。',
     ],
   },
 }
