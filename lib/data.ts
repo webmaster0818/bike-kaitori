@@ -287,6 +287,11 @@ const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
   // SVARTPILEN 125：日本公式に掲載なし。国際サイト /en-int/…/svartpilen-125-2024.html（Wayback 2026/1/24 保存版）・
   // /en-int・/en-gb/…/svartpilen-125-2025.html（2026-11-28 取得）とも「Displacement 125 cm³・Bore 58 mm・Stroke 47.3 mm」。出典 2024年式 124.9cc
   '38/999_16': { cc: 125, label: '2024年式。ハスクバーナ国際サイトの技術仕様（2024・2025年モデル）・58×47.3mm。2026-11-28 確認。2021〜2022年式は公式では未確認（出典カタログでは 124.7cc）' },
+  // 2026-12-02: 701 ENDURO。出典カタログも 2016年式 690・2017年式以降 692.7 だが、差3%未満で同じ値扱いになり「692.7cc」だけが出ていた。
+  // 日本公式の保存版（Wayback）: /jp/enduro/dual-sport/701-enduro（2015/10/31 取得「701 Enduro 2016」Displacement 690 cm³・Bore 102 mm・Stroke 84.5 mm）、
+  // /jp/enduro/dual-sport/701-enduro-1/（2017/3/18「701 ENDURO 2017」排気量 692.7 cm³・105×80mm）・/jp/enduro/701-enduro（2018/7/23「701 ENDURO 2018」同）・
+  // /ja-jp/models/enduro/dual-sport/701-enduro-2020.html（2020/9/28 同）。2024・2027年モデルは 2026-11-01 に日本公式で 692.7 を確認済み。2019年モデルは未確認
+  '38/13_2': { cc: 692.7, label: '2017年式以降。ハスクバーナ日本公式の技術仕様（2017・2018・2020年モデルは公式サイトの保存版、2024・2027年モデル）・105×80mm。2026-12-02 確認。2016年モデルは公式で 690cc（102×84.5mm）' },
   // ハーレーダビッドソン ジャパン公式のスペック（2026-11-02 確認・2025年モデルも同値）。出典カタログは 352.8cc / 499.5cc
   // https://www.harley-davidson.com/jp/ja/motorcycles/x-350.html 「排気量 353 cc・ボア 70.5mm・ストローク 45.2mm」（2026 HD350-10）
   // https://www.harley-davidson.com/jp/ja/motorcycles/x-500.html 「排気量 500 cc・ボア 69mm・ストローク 66.8mm」（2026 HD500-10A）
