@@ -449,6 +449,14 @@ const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
   // https://global.honda/jp/news/2008/2080620-cbr1000rr.html ・ /2014/2140121-cbr1000rr.html「SC59E 999・76.0×55.1」、
   // /2018/2180315-cbr1000rr.html「SC77E 999・76.0×55.1」
   '1/5_10': { cc: 999, label: '2008〜2019年式（SC59・SC77）。Honda 公式ニュースリリースの主要諸元。2026-11-17 確認。2004〜2007年式（SC57）は同リリースで 998cc' },
+  // 2026-12-05: ゴールドウイング（31_8）。出典カタログも 2001〜2016年式 1832・2018年式以降 1833 だが、
+  // 差3%未満で同じ値扱いになり「1833cc（2001〜2026年式）」と出ていた（CBR1000RR と同じ型）
+  // 現行 https://www.honda.co.jp/GOLDWING/ 主要諸元「ホンダ・8BL-SC79 総排気量 1,833」（2026年2月現在）・
+  // https://global.honda/jp/news/2018/2181012-goldwing.html「2BL-SC79・SC79E 1,833・73.0×73.0」
+  // https://global.honda/jp/news/2001/2010822-goldwing.html「BC-SC47・SC47E 1,832・74.0×71.0」・
+  // /2006/2060213-gl1800.html・https://www.honda.co.jp/news/2009/2090610-goldwing.html「EBL-SC47 1,832」
+  // GL1500：https://www.honda.co.jp/factbook/motor/GOLDWING/201411/GOLDWING_201411.pdf（2014年11月 プレスインフォメーション）「1,520cc 6 気筒エンジン」
+  '1/31_8': { cc: 1833, label: '2018〜2026年式（SC79）。Honda 公式の主要諸元（現行製品ページ・2018年ニュースリリース）。2001〜2016年式（GL1800・SC47）は Honda 公式ニュースリリース（2001・2006・2009年）で 1832cc、1988〜2000年式（GL1500）は Honda 公式資料で 1520cc。2026-12-05 確認' },
   // 2026-11-18: スズキ公式 SUZUKI DIGITAL LIBRARY（二輪車車種紹介）の主要諸元
   // https://www.suzuki.co.jp/suzuki_digital_library/2_moto/ss2_009.html「1988 WOLF（RGV250Γのエンジンをベース）総排気量 249cc・56×50.6」
   // 出典カタログは 1989・1990年式 249、1988年式だけ 219 で「1988年式は 219cc」と出ていた
