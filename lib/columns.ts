@@ -213,7 +213,7 @@ export const COLUMNS: Column[] = [
       { name: '総務省「平成28年度から軽自動車税の税率が変わります」', url: 'https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/102384.html' },
       { name: '総務省「新基準原付の課税上の取扱い等について」（令和7年4月1日）', url: 'https://www.soumu.go.jp/main_content/001002874.pdf' },
     ],
-    related: ['kojin-baibai', 'haisha-shomeisho', 'haisha-kaitori', 'shaken-gire', 'zeikin-nofu', 'shakensho-funshitsu'],
+    related: ['kojin-baibai', 'haisha-shomeisho', 'haisha-kaitori', 'shaken-gire', 'zeikin-nofu', 'shakensho-funshitsu', 'number-plate-baikyaku'],
   },
   {
     slug: 'kojin-baibai',
@@ -347,7 +347,7 @@ export const COLUMNS: Column[] = [
       { name: '東北運輸局 岩手運輸支局「小型二輪・軽二輪の廃車について」', url: 'https://wwwtb.mlit.go.jp/tohoku/it/touroku/it-to44.pdf' },
       { name: '総務省「自動車税・軽自動車税」', url: 'https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/149767_13.html' },
     ],
-    related: ['baikyaku-shorui', 'haisha-tetsuzuki', 'norikae', 'jumyo'],
+    related: ['baikyaku-shorui', 'haisha-tetsuzuki', 'norikae', 'jumyo', 'number-plate-baikyaku'],
   },
   {
     slug: 'jumyo',
@@ -798,7 +798,7 @@ export const COLUMNS: Column[] = [
       { name: '東北運輸局 岩手運輸支局「小型二輪・軽二輪の廃車について」', url: 'https://wwwtb.mlit.go.jp/tohoku/it/touroku/it-to44.pdf' },
       { name: '総務省「自動車税・軽自動車税」', url: 'https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/149767_13.html' },
     ],
-    related: ['kojin-baibai', 'kaitori-chirashi', 'haisha-shomeisho', 'jusho-henko', 'shakensho-funshitsu', 'etc-baikyaku'],
+    related: ['kojin-baibai', 'kaitori-chirashi', 'haisha-shomeisho', 'jusho-henko', 'shakensho-funshitsu', 'etc-baikyaku', 'number-plate-baikyaku'],
   },
   {
     slug: 'haisha-kaitori',
@@ -1708,7 +1708,7 @@ export const COLUMNS: Column[] = [
       { name: '東北運輸局「自動車の登録・検査の法定手数料変更について（令和8年4月1日）」', url: 'https://wwwtb.mlit.go.jp/tohoku/am/touroku/sonota/202604_tesuuryou_kaitei.pdf' },
       { name: '北海道運輸局「ユーザー車検受検案内」', url: 'https://wwwtb.mlit.go.jp/hokkaido/kensa/jukenannai/index.html' },
     ],
-    related: ['user-shaken', 'shaken-gire', 'zeikin-nofu', 'tenken', 'oogata-iji-hi'],
+    related: ['user-shaken', 'shaken-gire', 'zeikin-nofu', 'tenken', 'oogata-iji-hi', 'shodo-touroku-nenshiki'],
   },
   {
     slug: 'jusho-henko',
@@ -2159,7 +2159,7 @@ export const COLUMNS: Column[] = [
       { name: '自動車公正取引協議会「中古バイクの走行距離表示に関する実態調査を実施」（2018年3月7日）', url: 'https://www.aftc.or.jp/content/file/mc/download/aftc_info/aftcinfo_20180307.pdf' },
       { name: '自動車公正取引協議会「第2回 中古バイクの走行距離表示に関する実態調査を実施」（2018年8月29日）', url: 'https://www.aftc.or.jp/content/files/mc/download/aftc_info/aftcinfo_20180829.pdf' },
     ],
-    related: ['shufukureki', 'heikin-kakaku', 'baikyaku-shorui', 'tenken'],
+    related: ['shufukureki', 'heikin-kakaku', 'baikyaku-shorui', 'tenken', 'shodo-touroku-nenshiki'],
   },
   {
     slug: 'shufukureki',
@@ -2250,7 +2250,7 @@ export const COLUMNS: Column[] = [
       { name: '自動車公正取引協議会「二輪自動車業における表示に関する公正競争規約 新旧対照表（2025年4月1日施行）」', url: 'https://www.aftc.or.jp/content/files/mc/download/2025_0401kai_kiyaku_shinkyu.pdf' },
       { name: '自動車公正取引協議会「中古バイクの走行距離表示に関する実態調査を実施」（2018年3月7日）', url: 'https://www.aftc.or.jp/content/file/mc/download/aftc_info/aftcinfo_20180307.pdf' },
     ],
-    related: ['soukou-kyori-giji', 'kaitori-chirashi', 'heikin-kakaku', 'baikyaku-shorui'],
+    related: ['soukou-kyori-giji', 'kaitori-chirashi', 'heikin-kakaku', 'baikyaku-shorui', 'shodo-touroku-nenshiki'],
   },
   {
     slug: 'shakensho-funshitsu',
@@ -2443,7 +2443,204 @@ export const COLUMNS: Column[] = [
     sources: [
       { name: 'NEXCO西日本「お使いのクルマの情報を変更した場合はETC車載器の再セットアップが必要です」', url: 'https://www.w-nexco.co.jp/etc/etc_info/setup/shasaiki_setup.html' },
     ],
-    related: ['baikyaku-shorui', 'norikae', 'haisha-tetsuzuki', 'jusho-henko'],
+    related: ['baikyaku-shorui', 'norikae', 'haisha-tetsuzuki', 'jusho-henko', 'number-plate-baikyaku'],
+  },
+  {
+    slug: 'shodo-touroku-nenshiki',
+    title: '初度登録年月と年式の違い（車検証の記載・中古車の表示・重量税の経過年数）',
+    h1: '初度登録年月と年式の違い：中古バイクの表示と車検証の記載',
+    description:
+      'バイクの「初度登録年月」と「年式」の違いを、国土交通省の電子車検証の資料と二輪自動車公正競争規約にもとづいてご説明しています。年式（モデルイヤー）と登録の年がずれる例と、当サイトの車種ページでの年式の扱いもまとめました。',
+    published: D6,
+    checked: D6,
+    lead: {
+      tag: '定義の違い',
+      headline: '初度登録（届出）年は、そのバイクが最初に車両番号（ナンバー）の指定を受けた年です。年式は、メーカーがモデルに付ける年（モデルイヤー）です。',
+      text:
+        '中古バイクの店頭表示で必要とされているのは「初度登録（届出）年」で、二輪自動車公正競争規約の施行規則は、これを「最初に車両番号の指定を受けた年」と定めています。年式は規約の必要表示事項に含まれていません。メーカーは翌年の年式のモデルを前年中に発売することがあるため、2つの年は一致しない場合があります。',
+    },
+    sections: [
+      {
+        h2: '初度登録年月と年式の比較',
+        blocks: [
+          {
+            table: {
+              head: ['項目', '初度登録（届出）年・初度検査年月', '年式'],
+              rows: [
+                ['意味', '最初に車両番号の指定を受けた年（規約の定義）', 'メーカーがモデルに付ける年（例：カワサキ「2027 Z1100」）'],
+                ['記載されている書類・場所', '自動車検査証の券面（記載事項「初度登録年月／初度検査年月」）', 'メーカーの製品ページ・カタログ'],
+                ['中古車の店頭表示（規約）', '必要。不明の場合はその旨を表示', '必要表示事項にない'],
+                ['品質査定書・品質評価書の様式', '記載欄あり', '記載欄なし'],
+                ['自動車重量税の経過年数', '初度検査年月から数える（13年経過・18年経過）', '関係しない'],
+              ],
+              caption: '出典：自動車公正取引協議会「二輪自動車公正競争規約集（2024年10月）」規約 第12条第1項第2号・中古車に関する施行規則 第2条・品質査定書／品質評価書の様式、国土交通省 報道発表資料（令和4年5月20日）別紙3「自動車検査証の券面記載事項とICタグ記録事項」、国土交通省「令和8年度税制改正に伴う自動車重量税の税額」、カワサキモータースジャパン「2027 Z1100」。確認日 2026-12-07',
+            },
+          },
+          {
+            p: '国土交通省の資料では、電子車検証の券面には継続検査や変更登録等の影響を受けない基礎的な情報を記載するとされ、その中に「初度登録年月／初度検査年月」が含まれています。年式は券面の記載事項にありません。なお、251cc以上のバイク（二輪の小型自動車）は、道路運送車両法第4条で自動車登録ファイルへの登録の対象から除かれており、車検（検査）を受ける車両です。',
+          },
+          {
+            p: '自動車重量税は、初度検査年月からの経過年数で税額が変わります。251cc以上・自家用の2年分は、13年未満が3,800円、13年経過が4,600円、18年経過が5,000円です。年式が新しくても、初度検査が古ければ経過年数は初度検査年月から数えます。費用の合計は[251cc以上のバイクの車検費用](/column/shaken-hiyou/)でご説明しています。',
+          },
+        ],
+      },
+      {
+        h2: '年式と登録の年がずれる例',
+        blocks: [
+          {
+            p: 'カワサキモータースジャパンの製品ページでは、「2027 Z1100」の発売日を**2026年11月14日**としています（2026年12月7日確認）。このモデルを2026年中に新車で購入して登録した場合、年式は2027年モデル、初度登録（届出）年は2026年になります。',
+          },
+          {
+            p: '当サイトの車種ページの出典であるバイクブロスのバイクカタログで、年式別のページを2026年10月21日に取得した1,448車種のうち、すでに**2027年式のページがある車種は45**でした（当サイト集計）。メーカー別では、カワサキ29・トライアンフ6・ヤマハ4・スズキ2・モトグッツィ2・ホンダ1・KTM1です。暦の上では2026年の時点で、翌年の年式として扱われている車種があることを示しています。',
+          },
+          {
+            note: '販売店の在庫として保管された新車が、発売の翌年以降に初めて登録されることもあります。この場合も、規約上の表示は最初に車両番号の指定を受けた年です。',
+          },
+        ],
+      },
+      {
+        h2: '当サイトでの年式の扱いと売却時の確認事項',
+        blocks: [
+          {
+            p: '当サイトの車種ページで排気量に添えている「〇〇年式」は、出典カタログの年式ページの区分です。個々の車両の初度登録年ではありません。中古車の価格帯・流通台数も、初度登録年では分けずに車種ごとに集計しています。',
+          },
+          {
+            ul: [
+              '売却の際は、車検証などの書類に記載された年月を確認し、査定の申し込みに年式を書く場合は、どちらの年かを区別して伝えると行き違いを避けられます。',
+              '中古車の店頭表示では、初度登録（届出）年のほか、走行距離数・修復歴の有無なども表示事項です。詳しくは[走行距離疑義車とは](/column/soukou-kyori-giji/)と[バイクの修復歴](/column/shufukureki/)をご覧ください。',
+              '保有年数の統計（平均車齢）は初度検査からの経過年数で集計されています。[バイクの寿命](/column/jumyo/)でご説明しています。',
+            ],
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: '初度登録年月と年式は何が違いますか。',
+        a: '初度登録（届出）年は、そのバイクが最初に車両番号（ナンバー）の指定を受けた年です（二輪自動車公正競争規約 施行規則第2条）。年式は、メーカーがモデルに付ける年（モデルイヤー）です。',
+      },
+      {
+        q: '年式が新しいのに初度登録年が古くなることはありますか。',
+        a: '翌年の年式のモデルが前年中に発売されることがあります。たとえばカワサキの「2027 Z1100」は2026年11月14日発売で、2026年中に登録すれば初度登録年は2026年、年式は2027年モデルになります。',
+      },
+      {
+        q: '重量税の13年経過は年式から数えますか。',
+        a: '年式ではなく、初度検査年月から数えます。251cc以上・自家用の2年分は、13年未満3,800円・13年経過4,600円・18年経過5,000円です（国土交通省）。',
+      },
+    ],
+    sources: [
+      { name: '自動車公正取引協議会「二輪自動車公正競争規約集（2024年10月）」', url: 'https://www.aftc.or.jp/content/files/mc/kiyaku/2024_1008_202410ver_2rinkiyaku_hp.pdf' },
+      { name: '国土交通省 報道発表資料「道路運送車両法施行規則等の改正について ～車検証電子化による券面記載事項の変更…～」（令和4年5月20日）', url: 'https://www.mlit.go.jp/report/press/jidosha06_hh_000131.html' },
+      { name: '国土交通省 同 別紙（別紙3「自動車検査証の券面記載事項とICタグ記録事項」）', url: 'https://www.mlit.go.jp/report/press/content/001482329.pdf' },
+      { name: 'e-Gov 法令検索「道路運送車両法」（第4条）', url: 'https://laws.e-gov.go.jp/law/326AC0000000185' },
+      { name: '国土交通省「令和8年度税制改正に伴う自動車重量税の税額」', url: 'https://www.mlit.go.jp/jidosha/content/001884517.pdf' },
+      { name: 'カワサキモータースジャパン「2027 Z1100」', url: 'https://www.kawasaki-motors.com/ja-jp/motorcycle/z/supernaked/z1100/2027-z1100' },
+      { name: 'バイクブロス「バイクカタログ」（年式別ページ・2026年10月21日取得）', url: 'https://www.bikebros.co.jp/catalog/' },
+    ],
+    related: ['soukou-kyori-giji', 'shufukureki', 'shaken-hiyou', 'jumyo', 'baikyaku-shorui'],
+  },
+  {
+    slug: 'number-plate-baikyaku',
+    title: 'バイクを売却するときのナンバープレート（付けたまま渡す・返納する場合と買取店の手続き代行）',
+    h1: 'バイク売却時のナンバープレート：付けたまま渡すか返納するか',
+    description:
+      'バイクを売却・譲渡するときのナンバープレートの扱いを、125cc以下・126〜250cc・251cc以上の排気量別に、市区町村と運輸支局の案内から整理しました。買取店8社の公式サイトに書かれた名義変更・廃車・ナンバー返納の代行範囲も当サイトで並べています。',
+    published: D6,
+    checked: D6,
+    lead: {
+      tag: '排気量別の扱い',
+      headline: '126cc以上は、名義変更がナンバー変更を伴う場合にナンバープレートが変わり、廃車ではナンバープレートを返納します。125cc以下の原付は、付けたまま譲るか、廃車して返してから譲るかを選びます。',
+      text:
+        '買取店に売る場合、名義変更や廃車の手続きは店が代行すると公式サイトで案内している例が多い一方、原付の廃車を売り手自身に依頼している店もあります（当サイトで8社の公式サイトを確認）。引き渡しの前に、ナンバープレートと書類をどちらが手続きするかをご確認ください。',
+    },
+    sections: [
+      {
+        h2: '排気量別のナンバープレートの扱い',
+        blocks: [
+          {
+            table: {
+              head: ['排気量', '名義変更（譲渡）のとき', '廃車のとき'],
+              rows: [
+                ['125cc以下（原付）', '付けたまま譲る場合は区役所での手続き不要で、標識交付証明書と譲渡証明書を渡す。新所有者の名義変更では、住んでいる区のナンバーならナンバープレートの提出は不要', 'ナンバープレートと標識交付証明書（紛失時は不要）を出して廃車。他市区町村ナンバーの車両は廃車できない'],
+                ['126〜250cc（軽二輪）', '記載変更（名義変更）は手数料無料。ナンバー変更を伴う場合はナンバープレート代がかかる', '軽自動車届出済証返納申請でナンバープレート1枚を出す'],
+                ['251cc以上（小型二輪）', '記載変更（名義変更）は手数料無料。ナンバープレートが変更になる場合に限りナンバープレートを持参し、ナンバープレート代がかかる', '自動車検査証の返納（廃車）でナンバープレートを返す'],
+              ],
+              caption: '出典：横浜市「原動機付自転車等の手続きについて」、北陸信越運輸局 新潟運輸支局「各種登録手続きのご案内」（軽二輪・小型二輪）。確認日 2026-12-07',
+            },
+          },
+          {
+            p: '原付をナンバーを付けたまま譲った場合、新しい所有者が名義変更をしないと、旧所有者に軽自動車税が課税されることがあると横浜市は案内しています。軽自動車税は4月1日時点の所有者に1年分が課税されるため、3月末の譲渡は特に注意が必要です。手続きの詳細は[バイクの個人売買](/column/kojin-baibai/)と[バイクの廃車手続き](/column/haisha-tetsuzuki/)でご説明しています。',
+          },
+        ],
+      },
+      {
+        h2: '買取店に売る場合の手続きの代行範囲',
+        blocks: [
+          {
+            p: '当サイトで買取店ごとのガイドに掲載している8社について、名義変更・廃車・ナンバープレート返納の扱いを、各社の公式サイトの記載どおりに並べると次のとおりです。順位付けは行っていません。',
+          },
+          {
+            table: {
+              head: ['買取店', '公式サイトの記載'],
+              rows: [
+                ['バイクエース', '廃車手続きも代行可能。廃車証のコピーを後日郵送'],
+                ['バイク王', '名義変更・廃車届の手続きは無料で代行。会員登録すると名義変更・廃車証などの書類を約3週間でPDFでダウンロードできる'],
+                ['バイク査定ドットコム', '名義変更後に登録書のコピーを郵送'],
+                ['バイクショップロミオ', '書類手続きの代行についての記載なし（引取り料金0円、廃車代金が発生する場合の案内のみ）'],
+                ['バイクボーイ', '一部車両を除き、売却後の名義変更とナンバープレート返却の手続きを代行'],
+                ['バイクワン', '軽二輪以上は売却後に売り手がすることは特になし。原付（50〜125cc）は、後日売り手が市区町村役場で廃車手続き（ナンバープレート・標識交付証明書・名義人の印鑑が必要）'],
+                ['ユーメディア', '名義変更・廃車届けなどの書類手続きは同社が行う'],
+                ['レッドバロン', '買取後の名義変更・廃車届などの申請書類は無料で作成'],
+              ],
+              caption: '当サイト集計（掲載は五十音順）。出典：各社公式サイト（下記の出典一覧）。確認日 2026-12-07（ユーメディア・バイク王・バイクワン・バイクボーイ・バイクエース・バイク査定ドットコム・レッドバロン・バイクショップロミオの各ページ）',
+            },
+          },
+          {
+            p: '8社のうち、名義変更・廃車などの手続きを代行または書類作成すると明記しているのは7社です。そのうちバイクワンは、原付については売り手自身の廃車手続きを求めています。原付を売る場合は、ナンバープレートを付けたまま引き渡すのか、先に外して自分で廃車するのかを、契約の前に確認されることをおすすめします。',
+          },
+          {
+            note: '各社の手続きの範囲は変更されることがあります。ご利用前に、公式サイトにて最新情報をご確認ください。各社の会社情報・古物商許可などは[レッドバロン](/column/redbaron-kaitori/)・[バイク王](/column/bikeoh-kaitori/)・[バイクワン](/column/bikeone-kaitori/)などの買取店ガイドでご説明しています。',
+          },
+        ],
+      },
+      {
+        h2: 'ナンバープレートをなくした・盗まれた場合',
+        blocks: [
+          {
+            p: '126cc以上のバイクで、ナンバープレートを紛失・盗難により返納できない場合は、警察署への届出が必要です。バイクワンも、ナンバープレートを紛失した場合は警察署への届出と受理番号が必要で、その後の手続きは同社が代行するとしています。原付は、ナンバーを交付した市区町村で手続きします（横浜市は「ナンバープレートを破損、盗難、紛失したとき」の手続きを案内しています）。窓口ごとの必要書類は[バイクの廃車手続き](/column/haisha-tetsuzuki/)をご覧ください。',
+          },
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'バイクを売るとき、ナンバープレートは外して渡しますか。',
+        a: '買取店に売る場合は、名義変更や廃車の手続きを店が代行する例が多くあります（当サイトで確認した8社中7社が代行または書類作成を明記）。ただし原付の廃車を売り手に求める店もあるため、契約前にご確認ください。',
+      },
+      {
+        q: '原付をナンバーを付けたまま譲ることはできますか。',
+        a: '横浜市の案内では、ナンバープレートを付けたまま譲渡する場合、区役所での手続きは不要で、標識交付証明書と譲渡証明書を新しい所有者に渡します。新しい所有者が名義変更をしないと、旧所有者に軽自動車税が課税されることがあります。',
+      },
+      {
+        q: '名義変更でナンバープレートは変わりますか。',
+        a: '126cc以上は、名義変更がナンバー変更を伴う場合にナンバープレートが変わり、ナンバープレート代がかかります。名義変更の手数料自体は無料です（新潟運輸支局）。',
+      },
+    ],
+    sources: [
+      { name: '横浜市「原動機付自転車等の手続きについて」', url: 'https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/zeikin/y-shizei/keijidousyazei/gentsuki.html' },
+      { name: '北陸信越運輸局 新潟運輸支局「各種登録手続きのご案内」（軽二輪）', url: 'https://wwwtb.mlit.go.jp/hokushin/niigata/touroku/guidance/keinirinn.html' },
+      { name: '北陸信越運輸局 新潟運輸支局「各種登録手続きのご案内」（小型二輪）', url: 'https://wwwtb.mlit.go.jp/hokushin/niigata/touroku/guidance/nirinn.html' },
+      { name: 'バイクエース「オートバイを売る手順」', url: 'https://www.bike-ace.com/3.htm' },
+      { name: 'バイク王「バイク買取までの流れ」', url: 'https://www.8190.jp/stepup/selling/flow.html' },
+      { name: 'バイク査定ドットコム「ご売却成立までの流れ」', url: 'https://bikesatei.com/flow/' },
+      { name: 'バイクショップロミオ「バイク買取」', url: 'https://realeyes.co.jp/bike-buy/' },
+      { name: 'バイクボーイ「バイク買取の手順」', url: 'https://www.bikeboy.jp/process/' },
+      { name: 'バイクボーイ「バイク買取Q&A」', url: 'https://www.bikeboy.jp/faq/' },
+      { name: 'バイクワン「よくある質問」', url: 'https://www.bikeone.jp/qa/' },
+      { name: 'ユーメディア「バイク買取」', url: 'https://u-media.ne.jp/service/buying.php' },
+      { name: 'レッドバロン公式「ダイレクト買取」', url: 'https://www.redbaron.co.jp/sell/purchase/' },
+    ],
+    related: ['baikyaku-shorui', 'haisha-tetsuzuki', 'kojin-baibai', 'shakensho-funshitsu', 'etc-baikyaku'],
   },
   {
     slug: 'redbaron-kaitori',
