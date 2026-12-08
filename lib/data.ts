@@ -469,6 +469,16 @@ const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
   // https://global.honda/jp/news/2020/2200227-grom.html「2BJ-JC75 JC75E 124・52.4×57.9」
   // https://global.honda/jp/news/2014/2140414-grom.html「EBJ-JC61 JC61E 124・52.4×57.9」（本文「2013年6月に発売して以来」）
   '1/199_1': { cc: 123, label: '2021年式以降（2BJ-JC92）。Honda 公式ニュースリリース（2021年）の主要諸元。2014〜2020年式（EBJ-JC61・2BJ-JC75）は Honda 公式ニュースリリース（2014・2020年）で 124cc（2013年発売時の諸元は公式では未確認）。2026-12-07 確認' },
+  // 2026-12-08: PCX150（1/192_2）も同じ型。出典も 2012〜2017年式 152・2018年式以降 149 だが差3%未満で「149cc」だけが出ていた
+  // https://global.honda/jp/news/2012/2120420-pcx150.html「JBK-KF12 KF12E 152・58.0×57.9」（6/7発売）
+  // https://global.honda/jp/news/2014/2140411-pcx.html「JBK-KF18 KF18E 152・58.0×57.9」（5/16発売）
+  // https://global.honda/jp/news/2018/2180315-pcx.html「2BK-KF30 KF30E 149・57.3×57.9」（4/20発売）
+  '1/192_2': { cc: 149, label: '2018年4月発売以降の PCX150（2BK-KF30）。Honda 公式ニュースリリース（2018年）の主要諸元。2012〜2017年式（JBK-KF12・JBK-KF18）は Honda 公式ニュースリリース（2012・2014年）で 152cc。2026-12-08 確認' },
+  // 2026-12-08: Dio110（1/130_9）は出典 2011〜2013年式 107・2015〜2019年式 108・2021年式以降 109 だが差3%未満で「109cc（2026年式の値）」だった
+  // https://global.honda/jp/news/2011/2110628-dio110.html「EBJ-JF31 JF31E 107・50.0×55.0」（7/18発売）
+  // https://global.honda/jp/news/2015/2150227-dio110.html「EBJ-JF58 JF58E 108・50.0×55.1」（3/6発売）・/2019/2190131-dio110.html「2BJ-JF58 108」
+  // https://global.honda/jp/news/2021/2210129-dio110.html「2BJ-JK03 JK03E 109・47.0×63.1」・/2026/2260508-dio110.html「8BJ-JK03 109」
+  '1/130_9': { cc: 109, label: '2021年2月発売以降の Dio110（2BJ-JK03・8BJ-JK03）。Honda 公式ニュースリリース（2021・2026年）の主要諸元。2015〜2019年式（EBJ-JF58・2BJ-JF58）は Honda 公式ニュースリリース（2015・2019年）で 108cc、2011〜2013年式（EBJ-JF31）は 2011年のリリースで 107cc。2026-12-08 確認' },
   // 2026-11-18: スズキ公式 SUZUKI DIGITAL LIBRARY（二輪車車種紹介）の主要諸元
   // https://www.suzuki.co.jp/suzuki_digital_library/2_moto/ss2_009.html「1988 WOLF（RGV250Γのエンジンをベース）総排気量 249cc・56×50.6」
   // 出典カタログは 1989・1990年式 249、1988年式だけ 219 で「1988年式は 219cc」と出ていた
