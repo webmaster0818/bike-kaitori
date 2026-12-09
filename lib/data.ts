@@ -479,6 +479,21 @@ const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
   // https://global.honda/jp/news/2015/2150227-dio110.html「EBJ-JF58 JF58E 108・50.0×55.1」（3/6発売）・/2019/2190131-dio110.html「2BJ-JF58 108」
   // https://global.honda/jp/news/2021/2210129-dio110.html「2BJ-JK03 JK03E 109・47.0×63.1」・/2026/2260508-dio110.html「8BJ-JK03 109」
   '1/130_9': { cc: 109, label: '2021年2月発売以降の Dio110（2BJ-JK03・8BJ-JK03）。Honda 公式ニュースリリース（2021・2026年）の主要諸元。2015〜2019年式（EBJ-JF58・2BJ-JF58）は Honda 公式ニュースリリース（2015・2019年）で 108cc、2011〜2013年式（EBJ-JF31）は 2011年のリリースで 107cc。2026-12-08 確認' },
+  // 2026-12-09: 原付二種レジャー3車種も同じ型（出典は旧型 124・新型 123 だが差3%未満で「123cc」だけ）
+  // CT125・ハンターカブ（1/999_117）
+  // https://global.honda/jp/news/2020/2200320-ct125.html「2BJ-JA55 JA55E 124・52.4×57.9」（6/26発売）
+  // https://global.honda/jp/news/2022/2221007-ct125.html「8BJ-JA65 JA65E 123・50.0×63.1」（12/15発売）・/2026/2260130-ct125.html「8BJ-JA65 123」
+  '1/999_117': { cc: 123, label: '2022年12月発売以降の CT125・ハンターカブ（8BJ-JA65）。Honda 公式ニュースリリース（2022・2026年）の主要諸元。2020年6月発売の型（2BJ-JA55）は Honda 公式ニュースリリース（2020年）で 124cc。2026-12-09 確認' },
+  // モンキー125（1/999_54）
+  // https://global.honda/jp/news/2018/2180423-monkey125.html「2BJ-JB02 JB02E 124・52.4×57.9」（7/12発売）
+  // https://global.honda/jp/news/2021/2210916-monkey125.html「8BJ-JB03 JB03E 123・50.0×63.1」（9/27発売）
+  // https://global.honda/jp/news/2024/2240627-monkey125.html「8BJ-JB05 JB05E 123・50.0×63.1」（7/25発売）
+  '1/999_54': { cc: 123, label: '2021年9月発売以降のモンキー125（8BJ-JB03・8BJ-JB05）。Honda 公式ニュースリリース（2021・2024年）の主要諸元。2018年7月発売の型（2BJ-JB02）は Honda 公式ニュースリリース（2018年）で 124cc。2026-12-09 確認' },
+  // スーパーカブ C125（1/999_55）。出典には年式不明の 125 もある
+  // https://global.honda/jp/news/2018/2180628-supercubc125.html「2BJ-JA48 JA48E 124・52.4×57.9」（9/14発売）
+  // https://global.honda/jp/news/2021/2210916-supercubc125.html「8BJ-JA58 JA58E 123・50.0×63.1」（9/27発売）
+  // https://global.honda/jp/news/2026/2260130-c125.html「8BJ-JA71 JA71E 123・50.0×63.1」（3/6発売）
+  '1/999_55': { cc: 123, label: '2021年9月発売以降のスーパーカブ C125（8BJ-JA58・8BJ-JA71）。Honda 公式ニュースリリース（2021・2026年）の主要諸元。2018年9月発売の型（2BJ-JA48）は Honda 公式ニュースリリース（2018年）で 124cc。2026-12-09 確認' },
   // 2026-11-18: スズキ公式 SUZUKI DIGITAL LIBRARY（二輪車車種紹介）の主要諸元
   // https://www.suzuki.co.jp/suzuki_digital_library/2_moto/ss2_009.html「1988 WOLF（RGV250Γのエンジンをベース）総排気量 249cc・56×50.6」
   // 出典カタログは 1989・1990年式 249、1988年式だけ 219 で「1988年式は 219cc」と出ていた
