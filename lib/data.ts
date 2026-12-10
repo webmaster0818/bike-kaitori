@@ -494,6 +494,19 @@ const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
   // https://global.honda/jp/news/2021/2210916-supercubc125.html「8BJ-JA58 JA58E 123・50.0×63.1」（9/27発売）
   // https://global.honda/jp/news/2026/2260130-c125.html「8BJ-JA71 JA71E 123・50.0×63.1」（3/6発売）
   '1/999_55': { cc: 123, label: '2021年9月発売以降のスーパーカブ C125（8BJ-JA58・8BJ-JA71）。Honda 公式ニュースリリース（2021・2026年）の主要諸元。2018年9月発売の型（2BJ-JA48）は Honda 公式ニュースリリース（2018年）で 124cc。2026-12-09 確認' },
+  // 2026-12-10: 出典の年式ページに 648/649（CB650R・CBR650R）、124/124.9（CB125R）が混在し、
+  // 「（2024年式の値）」表示だった車種。Honda 公式は全型式で同じ値
+  // CB650R（1/999_76）・CBR650R（1/999_77）
+  // https://global.honda/jp/news/2019/2190121-cbr650r.html「CBR650R 2BL-RH03 648・67.0×46.0」（3/15発売）
+  // https://global.honda/jp/news/2020/2201211-cb650r.html「CB650R/CBR650R 2BL-RH03 648・67.0×46.0」（2021/1/28発売）
+  // https://global.honda/jp/news/2024/2240411-cb650r.html「CB650R/CBR650R（E-Clutch 含む）8BL-RH17 648・67.0×46.0」
+  // https://www.honda.co.jp/CB650R/spec/ 主要諸元（2024年4月現在）8BL-RH17 648
+  '1/999_76': { cc: 648, label: 'CB650R・CB650R E-Clutch（2BL-RH03・8BL-RH17）。Honda 公式ニュースリリース（2020・2024年）と製品ページの主要諸元（2024年4月現在）。2026-12-10 確認' },
+  '1/999_77': { cc: 648, label: 'CBR650R・CBR650R E-Clutch（2BL-RH03・8BL-RH17）。Honda 公式ニュースリリース（2019・2020・2024年）の主要諸元。2026-12-10 確認' },
+  // CB125R（1/999_43）
+  // https://global.honda/jp/news/2018/2180308-cb125r.html「2BJ-JC79 124・58.0×47.2」（3/9発売）
+  // https://global.honda/jp/news/2021/2210319-cb125r.html「8BJ-JC91 124・57.3×48.4」（4/22発売）・/2024/2240404-cb125r.html「8BJ-JC91 124」
+  '1/999_43': { cc: 124, label: 'CB125R（2BJ-JC79・8BJ-JC91）。Honda 公式ニュースリリース（2018・2021・2024年）の主要諸元。2026-12-10 確認' },
   // 2026-11-18: スズキ公式 SUZUKI DIGITAL LIBRARY（二輪車車種紹介）の主要諸元
   // https://www.suzuki.co.jp/suzuki_digital_library/2_moto/ss2_009.html「1988 WOLF（RGV250Γのエンジンをベース）総排気量 249cc・56×50.6」
   // 出典カタログは 1989・1990年式 249、1988年式だけ 219 で「1988年式は 219cc」と出ていた
