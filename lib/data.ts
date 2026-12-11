@@ -507,6 +507,17 @@ const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
   // https://global.honda/jp/news/2018/2180308-cb125r.html「2BJ-JC79 124・58.0×47.2」（3/9発売）
   // https://global.honda/jp/news/2021/2210319-cb125r.html「8BJ-JC91 124・57.3×48.4」（4/22発売）・/2024/2240404-cb125r.html「8BJ-JC91 124」
   '1/999_43': { cc: 124, label: 'CB125R（2BJ-JC79・8BJ-JC91）。Honda 公式ニュースリリース（2018・2021・2024年）の主要諸元。2026-12-10 確認' },
+  // 2026-12-11: 出典の年式ページに 1082/1084（NT1100）、754/755（XL750 TRANSALP）が混在（差3%未満で1つの値に束ねて表示）。
+  // Honda 公式は全型式で同じ値
+  // NT1100（1/999_155）
+  // https://global.honda/jp/news/2021/2211217-nt1100.html「8BL-SC84 SC84E 1,082・92.0×81.4」（2022/3/17発売）
+  // https://global.honda/jp/news/2023/2231012-nt1100.html「8BL-SC84 SC84E 1,082・92.0×81.4」（11/24発売）
+  // https://global.honda/jp/news/2024/2241212-nt1100.html「8BL-SC90 SC88E 1,082・92.0×81.4」（2025/1/23発売）
+  '1/999_155': { cc: 1082, label: 'NT1100（8BL-SC84・8BL-SC90）。Honda 公式ニュースリリース（2021・2023・2024年）の主要諸元。2026-12-11 確認' },
+  // XL750 TRANSALP（1/999_163）
+  // https://global.honda/jp/news/2023/2230316-xl750.html「8BL-RD16 RD16E 754・87.0×63.5」（5/25発売）
+  // https://global.honda/jp/news/2025/2250516-xl750.html「8BL-RD16 RD16E 754・87.0×63.5」（5/29発売）
+  '1/999_163': { cc: 754, label: 'XL750 TRANSALP（8BL-RD16）。Honda 公式ニュースリリース（2023・2025年）の主要諸元。2026-12-11 確認' },
   // 2026-11-18: スズキ公式 SUZUKI DIGITAL LIBRARY（二輪車車種紹介）の主要諸元
   // https://www.suzuki.co.jp/suzuki_digital_library/2_moto/ss2_009.html「1988 WOLF（RGV250Γのエンジンをベース）総排気量 249cc・56×50.6」
   // 出典カタログは 1989・1990年式 249、1988年式だけ 219 で「1988年式は 219cc」と出ていた
