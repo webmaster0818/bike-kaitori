@@ -518,6 +518,22 @@ const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
   // https://global.honda/jp/news/2023/2230316-xl750.html「8BL-RD16 RD16E 754・87.0×63.5」（5/25発売）
   // https://global.honda/jp/news/2025/2250516-xl750.html「8BL-RD16 RD16E 754・87.0×63.5」（5/29発売）
   '1/999_163': { cc: 754, label: 'XL750 TRANSALP（8BL-RD16）。Honda 公式ニュースリリース（2023・2025年）の主要諸元。2026-12-11 確認' },
+  // 2026-12-12: 出典の年式ページに 754/755（CB750 HORNET）、999/999.8（CB1000 HORNET）、1082/1084（アフリカツイン AS）が混在。
+  // Honda 公式（国内）は全型式で同じ値
+  // CB750 HORNET / E-Clutch（1/999_162）
+  // https://global.honda/jp/news/2025/2250124-cb750.html「8BL-RH24 RH24E 754・87.0×63.5」（2/13発売）
+  // https://global.honda/jp/news/2026/2260306-cb750.html「E-Clutch 8BL-RH24 RH24E 754・87.0×63.5」（4/16発売）
+  // https://www.honda.co.jp/CB750/spec/ 主要諸元（2026年3月現在）8BL-RH24 754
+  '1/999_162': { cc: 754, label: 'CB750 HORNET・CB750 HORNET E-Clutch（8BL-RH24）。Honda 公式ニュースリリース（2025・2026年）と製品ページの主要諸元（2026年3月現在）。2026-12-12 確認' },
+  // CB1000 HORNET / SP（1/999_170）
+  // https://global.honda/jp/news/2024/2241212-cb1000.html「HORNET/SP 共通 8BL-SC86 SC86E 999・76.0×55.1」（2025/1/23発売）
+  // https://www.honda.co.jp/CB1000/spec/ 主要諸元（2024年12月現在）8BL-SC86 999
+  '1/999_170': { cc: 999, label: 'CB1000 HORNET・CB1000 HORNET SP（8BL-SC86）。Honda 公式ニュースリリース（2024年）と製品ページの主要諸元（2024年12月現在）。2026-12-12 確認' },
+  // CRF1100L Africa Twin Adventure Sports / ES（1/999_116）
+  // https://global.honda/jp/news/2019/2191023-crf1100l.html「2BL-SD10 SD08E 1,082・92.0×81.4」（ES 2019/12/13・無印 2020/2/14 発売）
+  // https://global.honda/jp/news/2022/2220113-crf1100l.html「Adventure Sports ES 8BL-SD10 SD08E 1,082・92.0×81.4」（1/27発売）
+  // https://www.honda.co.jp/CRF1100L/spec/ 主要諸元（2026年1月現在）Adventure Sports ES DCT 8BL-SD15 1,082
+  '1/999_116': { cc: 1082, label: 'CRF1100L Africa Twin Adventure Sports・ES（2BL-SD10・8BL-SD10・8BL-SD15）。Honda 公式ニュースリリース（2019・2022年）と製品ページの主要諸元（2026年1月現在）。2026-12-12 確認' },
   // 2026-11-18: スズキ公式 SUZUKI DIGITAL LIBRARY（二輪車車種紹介）の主要諸元
   // https://www.suzuki.co.jp/suzuki_digital_library/2_moto/ss2_009.html「1988 WOLF（RGV250Γのエンジンをベース）総排気量 249cc・56×50.6」
   // 出典カタログは 1989・1990年式 249、1988年式だけ 219 で「1988年式は 219cc」と出ていた
