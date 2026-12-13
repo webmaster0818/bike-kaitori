@@ -534,6 +534,16 @@ const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
   // https://global.honda/jp/news/2022/2220113-crf1100l.html「Adventure Sports ES 8BL-SD10 SD08E 1,082・92.0×81.4」（1/27発売）
   // https://www.honda.co.jp/CRF1100L/spec/ 主要諸元（2026年1月現在）Adventure Sports ES DCT 8BL-SD15 1,082
   '1/999_116': { cc: 1082, label: 'CRF1100L Africa Twin Adventure Sports・ES（2BL-SD10・8BL-SD10・8BL-SD15）。Honda 公式ニュースリリース（2019・2022年）と製品ページの主要諸元（2026年1月現在）。2026-12-12 確認' },
+  // 2026-12-13: 旧車2車種。出典の年式ページに 995/996（VTR1000F）、399/398/408（CB400FOUR）が混在し、本番は「995cc」「399cc」だけだった
+  // VTR1000F ファイアーストーム（1/68_6）
+  // https://global.honda/jp/news/1997/2970327f.html「ファイアーストーム SC36 総排気量 995・98.0×66.0」（1997/3/27 リリース・4/21発売）
+  // https://www.honda.co.jp/factbook/motor/VTR1000F/199612/vtr96-018.html「VTR1000F（EDタイプ）総排気量 996・98×66」（1996年12月 プレスインフォメーション・欧州仕様）
+  '1/68_6': { cc: 995, label: '国内仕様のファイアーストーム（SC36）。Honda 公式ニュースリリース（1997年3月）の主要諸元・98.0×66.0mm。欧州仕様の VTR1000F（EDタイプ）は Honda 公式プレスインフォメーション（1996年12月）で 996cc。2026-12-13 確認' },
+  // CB400FOUR（1/7_14）
+  // https://global.honda/jp/news/1997/2970327c.html「CB400 FOUR NC36 総排気量 399・55.0×42.0」（1997/3/27 リリース・4/21発売）
+  // https://global.honda/jp/news/1974/2741203f.html「ドリームCB400FOUR 408・51.0×50.0」（昭和49年12月4日発売）
+  // https://global.honda/jp/news/1976/2760305.html「CB400FOUR-I・II 排気量 398・51.0×48.8」（昭和51年3月6日発売）
+  '1/7_14': { cc: 399, label: '1997年4月発売の CB400 FOUR（NC36）。Honda 公式ニュースリリース（1997年）の主要諸元・55.0×42.0mm。1974年発売のドリーム CB400FOUR は Honda 公式ニュースリリース（1974年）で 408cc、1976年発売の CB400FOUR-I・II は同（1976年）で 398cc。2026-12-13 確認' },
   // 2026-11-18: スズキ公式 SUZUKI DIGITAL LIBRARY（二輪車車種紹介）の主要諸元
   // https://www.suzuki.co.jp/suzuki_digital_library/2_moto/ss2_009.html「1988 WOLF（RGV250Γのエンジンをベース）総排気量 249cc・56×50.6」
   // 出典カタログは 1989・1990年式 249、1988年式だけ 219 で「1988年式は 219cc」と出ていた
