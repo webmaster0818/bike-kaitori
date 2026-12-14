@@ -544,6 +544,12 @@ const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
   // https://global.honda/jp/news/1974/2741203f.html「ドリームCB400FOUR 408・51.0×50.0」（昭和49年12月4日発売）
   // https://global.honda/jp/news/1976/2760305.html「CB400FOUR-I・II 排気量 398・51.0×48.8」（昭和51年3月6日発売）
   '1/7_14': { cc: 399, label: '1997年4月発売の CB400 FOUR（NC36）。Honda 公式ニュースリリース（1997年）の主要諸元・55.0×42.0mm。1974年発売のドリーム CB400FOUR は Honda 公式ニュースリリース（1974年）で 408cc、1976年発売の CB400FOUR-I・II は同（1976年）で 398cc。2026-12-13 確認' },
+  // 2026-12-14: VT250F（1/70_1）。出典の年式ページは 1982〜1985年式 248・1986〜1987年式 249 だが、差3%未満で「249cc」だけが出ていた
+  // https://global.honda/jp/news/1982/2820525.html「ホンダ VT250F エンジン MC08E 総排気量 248・60.0×44.0」（1982/5/25 リリース・6/10発売）
+  // https://global.honda/jp/news/1984/2840210.html「ホンダ・VT250F MC08 総排気量 248・60.0×44.0」（2/11発売）
+  // https://global.honda/jp/news/1986/2860409v.html「ホンダ・VT250F MC15 総排気量 249・60.0×44.1」（4/23発売）
+  // https://global.honda/jp/news/1987/2870128v.html「ホンダ・VT250F MC15 総排気量 249」（1/29発売）
+  '1/70_1': { cc: 249, label: '1986年4月発売以降の VT250F（MC15）。Honda 公式ニュースリリース（1986・1987年）の主要諸元・60.0×44.1mm。1982年発売の VT250F と1984年発売のモデル（MC08）は Honda 公式ニュースリリース（1982・1984年）で 248cc・60.0×44.0mm。2026-12-14 確認' },
   // 2026-11-18: スズキ公式 SUZUKI DIGITAL LIBRARY（二輪車車種紹介）の主要諸元
   // https://www.suzuki.co.jp/suzuki_digital_library/2_moto/ss2_009.html「1988 WOLF（RGV250Γのエンジンをベース）総排気量 249cc・56×50.6」
   // 出典カタログは 1989・1990年式 249、1988年式だけ 219 で「1988年式は 219cc」と出ていた
