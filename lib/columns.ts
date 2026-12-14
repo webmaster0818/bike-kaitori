@@ -28,6 +28,8 @@ export type Column = {
   faq: { q: string; a: string }[]
   sources: { name: string; url: string }[]
   related: string[]
+  // ASP の計測リンク（コードはASP発行のまま。リンク文言はブランド名のみ）
+  cta?: { name: string; href: string; pixel: string }
 }
 
 const D = '2026-11-28'
@@ -3372,6 +3374,12 @@ export const COLUMNS: Column[] = [
   },
   {
     slug: 'bikeone-kaitori',
+    // a8 s00000006147001 12/14 提携
+    cta: {
+      name: 'バイクワン',
+      href: 'https://px.a8.net/svt/ejp?a8mat=4BIQI9+E0WAGI+1BFI+61C2Q',
+      pixel: 'https://www17.a8.net/0.gif?a8mat=4BIQI9+E0WAGI+1BFI+61C2Q',
+    },
     title: 'バイクワンのバイク買取の条件（運営会社・古物商許可・対応エリア・手数料）',
     h1: 'バイクワンの買取：公式情報で確認できる条件',
     description:

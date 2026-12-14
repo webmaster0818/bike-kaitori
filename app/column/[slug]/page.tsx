@@ -98,12 +98,21 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       </p>
       <h1>{c.h1}</h1>
       <p className="note">公開日：{c.published} ／ 公式情報の確認日：{c.checked}</p>
+      {c.cta && <p className="note">PR・当ページはアフィリエイト広告を含みます</p>}
 
       <div className="verdict">
         <div className="tag">{c.lead.tag}</div>
         <p className="headline">{c.lead.headline}</p>
         <p style={{ margin: 0 }}><Inline text={c.lead.text} /></p>
       </div>
+
+      {c.cta && (
+        <p style={{ textAlign: 'center', margin: '0 0 26px' }}>
+          <span className="note">PR </span>
+          <a href={c.cta.href} target="_blank" rel="sponsored nofollow noopener">{c.cta.name}</a>
+          <img src={c.cta.pixel} width={1} height={1} alt="" style={{ border: 0 }} />
+        </p>
+      )}
 
       {c.sections.map((s, i) => (
         <section key={i}>
@@ -119,6 +128,13 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <p>{f.a}</p>
         </div>
       ))}
+
+      {c.cta && (
+        <p style={{ textAlign: 'center', margin: '26px 0' }}>
+          <span className="note">PR </span>
+          <a href={c.cta.href} target="_blank" rel="sponsored nofollow noopener">{c.cta.name}</a>
+        </p>
+      )}
 
       <h2>出典</h2>
       <p className="note">
