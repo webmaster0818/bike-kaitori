@@ -226,11 +226,12 @@ function groupByCc(vs: { year: number; key: string }[]): { groups: Map<string, s
  * ・1/999_147・999_185・999_164 Rebel 1100 / S Edition / 1100T：出典の 2025年式は 1084cc だが、
  *   Honda 公式（https://www.honda.co.jp/Rebel1100/ 主要諸元・2025年3月現在・8BL-SC87、3タイプ共通）は 1,082cm³。
  *   出典の 2021〜2024年式も 1082cc（2026-10-22 確認）
+ *   2026-12-19 再確認：同ページ（主要諸元 2025年3月現在・8BL-SC87・Rebel 1100 / T / S Edition 共通）総排気量 1,082cm³＝一致
  */
 const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
-  '1/999_147': { cc: 1082, label: 'Honda 公式の主要諸元。2026-10-22 確認' },
-  '1/999_185': { cc: 1082, label: 'Honda 公式の主要諸元。2026-10-22 確認' },
-  '1/999_164': { cc: 1082, label: 'Honda 公式の主要諸元。2026-10-22 確認' },
+  '1/999_147': { cc: 1082, label: 'Honda 公式の主要諸元（2025年3月現在・8BL-SC87）。2026-12-19 確認' },
+  '1/999_185': { cc: 1082, label: 'Honda 公式の主要諸元（2025年3月現在・8BL-SC87）。2026-12-19 確認' },
+  '1/999_164': { cc: 1082, label: 'Honda 公式の主要諸元（2025年3月現在・8BL-SC87）。2026-12-19 確認' },
   // ヤマハ公式 機能・装備ページ「排気量320cm3のMT-03」「排気量320cm3のYZF-R3」（2026-10-23 確認）。
   // https://www.yamaha-motor.co.jp/mc/lineup/mt-25/feature.html ・ /mc/lineup/yzf-r25/feature.html
   // 主要諸元の表（spec.html）は諸元データ JSON が 503 で読めなかった。出典カタログは 2025年式以降 321cc
