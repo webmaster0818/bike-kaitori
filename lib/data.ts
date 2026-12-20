@@ -235,8 +235,10 @@ const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
   // ヤマハ公式 機能・装備ページ「排気量320cm3のMT-03」「排気量320cm3のYZF-R3」（2026-10-23 確認）。
   // https://www.yamaha-motor.co.jp/mc/lineup/mt-25/feature.html ・ /mc/lineup/yzf-r25/feature.html
   // 主要諸元の表（spec.html）は諸元データ JSON が 503 で読めなかった。出典カタログは 2025年式以降 321cc
-  '2/43_8': { cc: 320, label: 'ヤマハ公式の製品ページ。2026-10-23 確認' },
-  '2/106_12': { cc: 320, label: 'ヤマハ公式の製品ページ。2026-10-23 確認' },
+  // 2026-12-20 再確認：主要諸元の表（/mc/lineup/mt-25/spec.html・/mc/lineup/yzf-r25/spec.html が読む
+  // /mc/spec-data/spec_compare_db_20261215.json）MT-03-2027・YZF-R3-2026 とも 8BL-RH25J「320cm3」・68.0mm×44.1mm＝一致
+  '2/43_8': { cc: 320, label: 'ヤマハ公式の主要諸元（MT-03 2027年モデル・8BL-RH25J）。2026-12-20 確認' },
+  '2/106_12': { cc: 320, label: 'ヤマハ公式の主要諸元（YZF-R3 2026年モデル・8BL-RH25J）。2026-12-20 確認' },
   // カワサキ公式 2027年モデルの主要諸元「総排気量 1,098cm³」（2026-10-24 確認・5車種とも同じ）。出典カタログは 1098.9cc
   // https://www.kawasaki-motors.com/ja-jp/motorcycle/z/supernaked/z1100/2027-z1100 ・ /2027-z1100-se
   // /ja-jp/motorcycle/ninja/sport/ninja-1100sx/2027-ninja-1100sx ・ /2027-ninja-1100sx-se
