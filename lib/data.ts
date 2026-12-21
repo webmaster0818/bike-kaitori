@@ -243,8 +243,9 @@ const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
   // https://www.kawasaki-motors.com/ja-jp/motorcycle/z/supernaked/z1100/2027-z1100 ・ /2027-z1100-se
   // /ja-jp/motorcycle/ninja/sport/ninja-1100sx/2027-ninja-1100sx ・ /2027-ninja-1100sx-se
   // /ja-jp/motorcycle/versys/adventure-touring/versys-1100/2027-versys-1100-se
-  '4/73_10': { cc: 1098, label: 'カワサキ公式の主要諸元。2026-10-24 確認' },
-  '4/999_141': { cc: 1098, label: 'カワサキ公式の主要諸元。2026-10-24 確認' },
+  // 2026-12-21 再確認：/2027-z1100・/2027-z1100-se の主要諸元とも 型式 8BL-ZRT10G・総排気量 1,098cm³・77.0mm x 59.0mm＝一致
+  '4/73_10': { cc: 1098, label: 'カワサキ公式の主要諸元（Z1100 2027年モデル・8BL-ZRT10G）。2026-12-21 確認' },
+  '4/999_141': { cc: 1098, label: 'カワサキ公式の主要諸元（Z1100 SE 2027年モデル・8BL-ZRT10G）。2026-12-21 確認' },
   '4/999_135': { cc: 1098, label: 'カワサキ公式の主要諸元。2026-10-24 確認' },
   '4/999_136': { cc: 1098, label: 'カワサキ公式の主要諸元。2026-10-24 確認' },
   '4/999_134': { cc: 1098, label: 'カワサキ公式の主要諸元。2026-10-24 確認' },
