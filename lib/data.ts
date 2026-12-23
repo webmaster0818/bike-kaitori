@@ -254,12 +254,14 @@ const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
   // 出典カタログは 775.8cc（年式ページに 776.0cc もあり）
   // 2026-10-27: 製品サイトの主要諸元（型式 8BL-EM1AA「総排気量 775cm3」）も読めたので確認元を差し替え
   // https://www1.suzuki.co.jp/motor/lineup/gsx800ttrqbm6/?page=style
-  '3/999_113': { cc: 775, label: 'スズキ公式の主要諸元。2026-10-27 確認' },
+  // 2026-12-23 再確認：上の URL は 2027年モデルの /motor/lineup/gsx800ttrqbm7/?page=style へ転送。型式 8BL-EM1AA・総排気量 775cm3・84.0mm×70.0mm＝一致
+  '3/999_113': { cc: 775, label: 'スズキ公式の主要諸元（8BL-EM1AA）。2026-12-23 確認' },
   // Honda 公式 製品ページの主要諸元（2026-10-26 確認）。出典カタログは小数第1位まで（PCX 2021年式以降 124.8cc・CB1000F 999.8cc）
   // https://www.honda.co.jp/PCX/ 「PCX 8BJ-JK05 総排気量 124」（2025年1月現在）
   // https://www.honda.co.jp/CB1000F/ 「CB1000F／CB1000F SE 8BL-SC94 総排気量 999」（2025年10月現在）
-  '1/192_1': { cc: 124, label: 'Honda 公式の主要諸元。2026-10-26 確認' },
-  '1/999_187': { cc: 999, label: 'Honda 公式の主要諸元。2026-10-26 確認' },
+  // 2026-12-23 再確認：/PCX/spec/（2025年1月現在・8BJ-JK05・124）・/CB1000F/spec/（2025年10月現在・8BL-SC94・999）＝一致
+  '1/192_1': { cc: 124, label: 'Honda 公式の主要諸元（2025年1月現在・8BJ-JK05）。2026-12-23 確認' },
+  '1/999_187': { cc: 999, label: 'Honda 公式の主要諸元（2025年10月現在・8BL-SC94）。2026-12-23 確認' },
   // ヤマハ公式 製品ページ「価格・仕様」の主要諸元（各ページが読む諸元データ JSON。2026-10-27 確認）。出典カタログは 124.8cc / 124.7cc
   // /mc/lineup/fazzio/spec.html（spec_compare_db_20260309.json Fazzio-2026 8BJ-SEL6J「124cm3」）
   // /mc/lineup/mt-125/spec.html（spec_compare_db_20231012.json MT-125-2023 8BJ-RE45J「124cm3」）
