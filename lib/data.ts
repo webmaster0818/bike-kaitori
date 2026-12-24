@@ -267,10 +267,12 @@ const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
   // /mc/lineup/mt-125/spec.html（spec_compare_db_20231012.json MT-125-2023 8BJ-RE45J「124cm3」）
   // /mc/lineup/xsr125/spec.html（spec_compare_db_20250319.json XSR125-2025 8BJ-RE46J「124cm3」）
   // /mc/lineup/yzf-r125/spec.html（spec_compare_db_20230921.json YZF-R125-2023 8BJ-RE45J「124cm3」）
-  '2/999_121': { cc: 124, label: 'ヤマハ公式の主要諸元。2026-10-27 確認' },
-  '2/999_13': { cc: 124, label: 'ヤマハ公式の主要諸元。2026-10-27 確認' },
-  '2/999_107': { cc: 124, label: 'ヤマハ公式の主要諸元。2026-10-27 確認' },
-  '2/106_8': { cc: 124, label: 'ヤマハ公式の主要諸元。2026-10-27 確認' },
+  // 2026-12-24 再確認：4車種とも spec.html 200・諸元データ /mc/spec-data/spec_compare_db_20261215.json で型式・「124cm3」が一致
+  // （内径×行程 Fazzio 52.4mm×57.9mm、MT-125／XSR125／YZF-R125 52.0mm×58.7mm）
+  '2/999_121': { cc: 124, label: 'ヤマハ公式の主要諸元（Fazzio 2026年モデル・8BJ-SEL6J）。2026-12-24 確認' },
+  '2/999_13': { cc: 124, label: 'ヤマハ公式の主要諸元（MT-125 2023年モデル・8BJ-RE45J）。2026-12-24 確認' },
+  '2/999_107': { cc: 124, label: 'ヤマハ公式の主要諸元（XSR125 2025年モデル・8BJ-RE46J）。2026-12-24 確認' },
+  '2/106_8': { cc: 124, label: 'ヤマハ公式の主要諸元（YZF-R125 2023年モデル・8BJ-RE45J）。2026-12-24 確認' },
   // ヤマハ公式 製品ページ「価格・仕様」の主要諸元（2026-10-29 確認）。出典カタログは 124.6cc / 124.7cc
   // /mc/lineup/cygnus-x/spec.html（spec_compare_db_20260422.json CYGNUS-X-2026 8BJ-SEM5J「124cm³」。出典の 2020年式以前は 124cc）
   // /mc/lineup/cygnus-gryphus/spec.html（spec_compare_db_20250410.json CYGNUS-GRYPHUS-2025 8BJ-SEJ4J「124cm3」）
