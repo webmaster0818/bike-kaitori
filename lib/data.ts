@@ -277,12 +277,14 @@ const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
   // /mc/lineup/cygnus-x/spec.html（spec_compare_db_20260422.json CYGNUS-X-2026 8BJ-SEM5J「124cm³」。出典の 2020年式以前は 124cc）
   // /mc/lineup/cygnus-gryphus/spec.html（spec_compare_db_20250410.json CYGNUS-GRYPHUS-2025 8BJ-SEJ4J「124cm3」）
   // /mc/lineup/wr125r/spec.html（spec_compare_db_20251218.json WR125R-2026 8BJ-DE14J「124cm3」。出典の 2009〜2014年式は海外仕様）
-  '2/123_2': { cc: 124, label: 'ヤマハ公式の主要諸元。2026-10-29 確認' },
-  '2/999_104': { cc: 124, label: 'ヤマハ公式の主要諸元。2026-10-29 確認' },
-  '2/80_3': { cc: 124, label: 'ヤマハ公式の主要諸元。2026-10-29 確認' },
+  // 2026-12-25 再確認：3車種とも spec.html 200・諸元データ /mc/spec-data/spec_compare_db_20261215.json で型式・「124cm3」・内径×行程 52.0mm×58.7mm が一致
+  '2/123_2': { cc: 124, label: 'ヤマハ公式の主要諸元（シグナス X 2026年モデル・8BJ-SEM5J）。2026-12-25 確認' },
+  '2/999_104': { cc: 124, label: 'ヤマハ公式の主要諸元（シグナス グリファス 2025年モデル・8BJ-SEJ4J）。2026-12-25 確認' },
+  '2/80_3': { cc: 124, label: 'ヤマハ公式の主要諸元（WR125R 2026年モデル・8BJ-DE14J）。2026-12-25 確認' },
   // E-Vino は電動。出典カタログの「0.58」は排気量ではない。ヤマハ公式の主要諸元（/mc/lineup/e-vino/spec.html・
   // spec_compare_db_20220824.json E-Vino-2022 ZAD-SY11J）は排気量「-」、原動機は交流同期電動機（2026-10-29 確認）
-  '2/187_1': { cc: null, label: '電動モデル。ヤマハ公式の主要諸元では排気量「-」。2026-10-29 確認' },
+  // 2026-12-25 再確認：諸元データ spec_compare_db_20261215.json E-Vino-2022 ZAD-SY11J・排気量「-」・交流同期電動機＝一致
+  '2/187_1': { cc: null, label: '電動モデル。ヤマハ公式の主要諸元（E-Vino 2022年モデル・ZAD-SY11J）では排気量「-」。2026-12-25 確認' },
   // ハスクバーナ公式（ja-jp）の技術仕様（2026-11-01 確認）。出典カタログは全年式 889.5cc
   // https://www.husqvarna-motorcycles.com/ja-jp/models/travel/norden-901-2026.html ・ /norden-901-expedition2026.html
   // 「排気量 889 cm³・ボア 90.7mm・ストローク 68.8mm」（並列2気筒。内径×行程からの計算も 889.05）
