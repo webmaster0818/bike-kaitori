@@ -284,11 +284,13 @@ const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
   // E-Vino は電動。出典カタログの「0.58」は排気量ではない。ヤマハ公式の主要諸元（/mc/lineup/e-vino/spec.html・
   // spec_compare_db_20220824.json E-Vino-2022 ZAD-SY11J）は排気量「-」、原動機は交流同期電動機（2026-10-29 確認）
   // 2026-12-25 再確認：諸元データ spec_compare_db_20261215.json E-Vino-2022 ZAD-SY11J・排気量「-」・交流同期電動機＝一致
-  '2/187_1': { cc: null, label: '電動モデル。ヤマハ公式の主要諸元（E-Vino 2022年モデル・ZAD-SY11J）では排気量「-」。2026-12-25 確認' },
+  // 2026-12-26 /mc/lineup/e-vino/（製品ページ）に「発売日：2022年9月30日」「生産終了モデル」「在庫につきましては、販売店にお問合せください。」
+  '2/187_1': { cc: null, label: '電動モデル。ヤマハ公式の主要諸元（E-Vino 2022年モデル・ZAD-SY11J）では排気量「-」。ヤマハ公式の製品ページの表示は「生産終了モデル」。2026-12-26 確認' },
   // ハスクバーナ公式（ja-jp）の技術仕様（2026-11-01 確認）。出典カタログは全年式 889.5cc
   // https://www.husqvarna-motorcycles.com/ja-jp/models/travel/norden-901-2026.html ・ /norden-901-expedition2026.html
   // 「排気量 889 cm³・ボア 90.7mm・ストローク 68.8mm」（並列2気筒。内径×行程からの計算も 889.05）
-  '38/999_11': { cc: 889, label: 'ハスクバーナ公式の技術仕様（2026年モデル）。2026-11-01 確認' },
+  // 2026-12-26 再確認：2026年モデルの同じ頁で 889 cm³・90.7mm・68.8mm＝一致
+  '38/999_11': { cc: 889, label: 'ハスクバーナ公式の技術仕様（Norden 901 2026年モデル・ボア90.7mm×ストローク68.8mm）。2026-12-26 確認' },
   // SVARTPILEN 401：2024・2026年モデル、VITPILEN 401：2026年モデルは日本公式 398.6cm³（89×64mm・2026-11-28 確認）。
   // 2022年モデルは日本公式の技術仕様（Wayback 2023/1/23 保存版 /ja-jp/models/naked/svartpilen/svartpilen-401-2022.html・
   // /vitpilen/vitpilen-401-2022.html）で両車とも「排気量 373 cm³・ボア 89 mm」。出典カタログは 2018〜2022年式 373.2cc
