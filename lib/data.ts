@@ -308,8 +308,9 @@ const OFFICIAL_CC: Record<string, { cc: number | null; label: string }> = {
   // https://www.harley-davidson.com/jp/ja/motorcycles/x-350.html 「排気量 353 cc・ボア 70.5mm・ストローク 45.2mm」（2026 HD350-10）
   // https://www.harley-davidson.com/jp/ja/motorcycles/x-500.html 「排気量 500 cc・ボア 69mm・ストローク 66.8mm」（2026 HD500-10A）
   // /jp/ja/motorcycles/2025/x-350.html ・ /2025/x-500.html も 353 cc / 500 cc
-  '5/999_121': { cc: 353, label: 'ハーレーダビッドソン公式のスペック。2026-11-02 確認' },
-  '5/999_122': { cc: 500, label: 'ハーレーダビッドソン公式のスペック。2026-11-02 確認' },
+  // 2026-12-27 再確認：公式の車種ページは /jp/ja/motorcycles/2026/x-350.html ・ /2026/x-500.html に移動（旧 URL は 404 へ転送）。353 cc・70.5×45.2mm（HD350-10）、500 cc・69×66.8mm（HD500-10A）＝一致
+  '5/999_121': { cc: 353, label: 'ハーレーダビッドソン公式のスペック（X350 2026年モデル・HD350-10・ボア70.5mm×ストローク45.2mm）。2026-12-27 確認' },
+  '5/999_122': { cc: 500, label: 'ハーレーダビッドソン公式のスペック（X500 2026年モデル・HD500-10A・ボア69mm×ストローク66.8mm）。2026-12-27 確認' },
   // FXST ソフテイルスタンダード：ハーレーダビッドソン ジャパン公式の旧年式ページ（Wayback 保存版・2026-11-24 確認）
   // /jp/ja/motorcycles/2022/softail-standard.html（2023/9/30 取得）・/2023/softail-standard.html・/2024/softail-standard.html
   // いずれも「ボア 100 mm・ストローク 111.1 mm・排気量 1,745 cc」。出典カタログは 2020年式 1746cc（2020年モデルの公式ページ保存版は諸元が読めず未確認）
