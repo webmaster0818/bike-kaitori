@@ -111,13 +111,13 @@ export const MODEL_SEO: Record<string, ModelSeo> = {
     titleSuffix: '中古車価格帯と流通台数',
     usedNow: { min: 597000, max: 1500000, count: 12, checkedAt: '2026-11-14', note: '価格は車両価格で、支払総額は600,000円〜1,600,000円です。年式の記載がある5台は1990〜1995年式で、2台は「走行距離疑義車」の表示があります' },
     newCar: {
-      text: 'カワサキ公式サイト（日本）のモデル一覧に掲載がなく、バイクブロスの新車の販売車両も0台です。',
-      descText: '新車は公式のモデル一覧に掲載がなく、バイクブロスの販売車両も0台です（2026-11-14確認）。',
+      text: 'カワサキ公式サイト（日本）のモデル一覧に掲載がありません。バイクブロスの新車の販売車両は、2026-11-14 の確認で0台でした。',
+      descText: '新車は公式のモデル一覧に掲載がありません（2026-12-31確認）。',
       sources: [
         { label: 'カワサキ公式サイト（日本）', url: 'https://www.kawasaki-motors.com/ja-jp/' },
-        { label: 'バイクブロス 新車ページ', url: 'https://www.bikebros.co.jp/catalog/4/80_2/new-bike/' },
+        { label: 'バイクブロス 新車ページ（2026-11-14 確認）', url: 'https://www.bikebros.co.jp/catalog/4/80_2/new-bike/' },
       ],
-      checkedAt: '2026-11-14',
+      checkedAt: '2026-12-31',
     },
   },
   '14/999_20': {
@@ -200,13 +200,13 @@ export const MODEL_SEO: Record<string, ModelSeo> = {
     usedNow: { min: 278100, max: 509000, count: 73, checkedAt: '2026-11-14', note: '在庫一覧の件数表示は72件です' },
     sales: {
       text: 'ヤマハ発動機のニュースリリース（2026年5月13日発表・発売日 2026年6月30日）と製品ページに車種別の販売台数の記載はなく、公表値は見当たりません。全国軽自動車協会連合会の統計はメーカー別・都道府県別で、車種別の表はありません。当ページの台数はバイクブロスに掲載中の在庫台数で、販売台数ではありません。',
-      descText: '車種別の販売台数の公表値は見当たりません（2026-11-14確認）。',
+      descText: '車種別の販売台数の公表値は見当たりません（2026-12-31確認）。',
       sources: [
         { label: 'ヤマハ発動機 ニュースリリース', url: 'https://global.yamaha-motor.com/jp/news/2026/0513/xsr155.html' },
         { label: 'ヤマハ発動機 XSR155 製品ページ', url: 'https://www.yamaha-motor.co.jp/mc/lineup/xsr155/' },
         { label: '全国軽自動車協会連合会 二輪車の統計', url: 'https://www.zenkeijikyo.or.jp/statistics/2ken' },
       ],
-      checkedAt: '2026-11-14',
+      checkedAt: '2026-12-31',
     },
   },
   '4/999_128': {
@@ -223,22 +223,22 @@ export const MODEL_SEO: Record<string, ModelSeo> = {
       checkedAt: '2026-11-14',
     },
     newCar: {
-      text: 'カワサキ公式の製品ページでは、2026年モデル W230 のメーカー希望小売価格は665,500円です。新車の実勢価格はバイクブロスのカタログで545,000円〜798,000円（224台）です',
-      descText: '2026年モデルのメーカー希望小売価格は665,500円です（2026-11-14確認）。',
+      text: 'カワサキ公式の製品ページでは、2026年モデル・2027年モデルの W230 のメーカー希望小売価格はいずれも665,500円です。新車の実勢価格はバイクブロスのカタログで545,000円〜798,000円（224台・2026-11-14 時点）です',
+      descText: '2026年・2027年モデルのメーカー希望小売価格は665,500円です（2026-12-31確認）。',
       sources: [
         { label: 'カワサキ W230 製品ページ', url: 'https://www.kawasaki-motors.com/ja-jp/motorcycle/w/retro-classic/w230' },
-        { label: 'バイクブロス カタログ', url: 'https://www.bikebros.co.jp/catalog/4/999_128/' },
+        { label: 'バイクブロス カタログ（2026-11-14 確認）', url: 'https://www.bikebros.co.jp/catalog/4/999_128/' },
       ],
-      checkedAt: '2026-11-14',
+      checkedAt: '2026-12-31',
     },
     sales: {
       text: 'カワサキの製品ページに車種別の販売台数の記載はなく、公表値は見当たりません。全国軽自動車協会連合会の統計はメーカー別・都道府県別で、車種別の表はありません。当ページの台数はバイクブロスに掲載中の在庫台数で、販売台数ではありません。',
-      descText: '車種別の販売台数の公表値は見当たりません（2026-11-14確認）。',
+      descText: '車種別の販売台数の公表値は見当たりません（2026-12-31確認）。',
       sources: [
         { label: 'カワサキ W230 製品ページ', url: 'https://www.kawasaki-motors.com/ja-jp/motorcycle/w/retro-classic/w230' },
         { label: '全国軽自動車協会連合会 二輪車の統計', url: 'https://www.zenkeijikyo.or.jp/statistics/2ken' },
       ],
-      checkedAt: '2026-11-14',
+      checkedAt: '2026-12-31',
     },
   },
   '4/999_115': {
@@ -256,22 +256,22 @@ export const MODEL_SEO: Record<string, ModelSeo> = {
       checkedAt: '2026-11-14',
     },
     newCar: {
-      text: 'カワサキ公式の製品ページでは、メーカー希望小売価格は2026年モデル・2027年モデルの Z650RS が1,089,000円、2027年モデルの Z650RS Black Ball Edition が1,111,000円です（いずれもカワサキプラザ専用モデル）。新車の実勢価格はバイクブロスのカタログで1,056,000円〜1,111,000円（81台）です',
-      descText: 'メーカー希望小売価格は1,089,000円です（2026-11-14確認）。',
+      text: 'カワサキ公式の製品ページでは、メーカー希望小売価格は2026年モデル・2027年モデルの Z650RS が1,089,000円、2027年モデルの Z650RS Black Ball Edition が1,111,000円です（いずれもカワサキプラザ専用モデル）。新車の実勢価格はバイクブロスのカタログで1,056,000円〜1,111,000円（81台・2026-11-14 時点）です',
+      descText: 'メーカー希望小売価格は1,089,000円です（2026-12-31確認）。',
       sources: [
         { label: 'カワサキ Z650RS 製品ページ', url: 'https://www.kawasaki-motors.com/ja-jp/motorcycle/z/retro-sport/z650rs' },
-        { label: 'バイクブロス カタログ', url: 'https://www.bikebros.co.jp/catalog/4/999_115/' },
+        { label: 'バイクブロス カタログ（2026-11-14 確認）', url: 'https://www.bikebros.co.jp/catalog/4/999_115/' },
       ],
-      checkedAt: '2026-11-14',
+      checkedAt: '2026-12-31',
     },
     sales: {
       text: 'カワサキの製品ページに車種別の販売台数の記載はなく、公表値は見当たりません。全国軽自動車協会連合会の統計はメーカー別・都道府県別で、車種別の表はありません。当ページの台数はバイクブロスに掲載中の在庫台数で、販売台数ではありません。',
-      descText: '車種別の販売台数の公表値は見当たりません（2026-11-14確認）。',
+      descText: '車種別の販売台数の公表値は見当たりません（2026-12-31確認）。',
       sources: [
         { label: 'カワサキ Z650RS 製品ページ', url: 'https://www.kawasaki-motors.com/ja-jp/motorcycle/z/retro-sport/z650rs' },
         { label: '全国軽自動車協会連合会 二輪車の統計', url: 'https://www.zenkeijikyo.or.jp/statistics/2ken' },
       ],
-      checkedAt: '2026-11-14',
+      checkedAt: '2026-12-31',
     },
   },
   // 「バルカン900カスタム 中古」2@19.5（10/21〜11/18）・9/15〜「中古」11@24.0・「新車」10@31.2。title・h1 は車名「バルカン900カスタム」を含むため据え置き（2026-11-21）
