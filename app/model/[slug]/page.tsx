@@ -162,6 +162,18 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                   </td>
                 </tr>
               )}
+              {seo.official && (
+                <tr>
+                  <th>公式情報</th>
+                  <td>
+                    {seo.official.text}（{seo.official.checkedAt} 確認：
+                    {seo.official.sources.map((x, i) => (
+                      <span key={x.url}>{i > 0 && '・'}<a href={x.url} rel="noopener noreferrer" target="_blank">{x.label}</a></span>
+                    ))}
+                    ）
+                  </td>
+                </tr>
+              )}
             </tbody>
           </table>
         </div>

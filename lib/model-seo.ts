@@ -15,6 +15,8 @@ export type ModelSeo = {
   sales?: { text: string; descText: string; sources: { label: string; url: string }[]; checkedAt: string }
   /** 新車についての答え（検索語に「新車」がある車種だけ） */
   newCar?: { text: string; descText: string; sources: { label: string; url: string }[]; checkedAt: string }
+  /** メーカー・輸入元の公式ページで確認日に読んだ諸元。中古車を比べるときの基準として冒頭の表に出す */
+  official?: { text: string; sources: { label: string; url: string }[]; checkedAt: string }
   /** 同じ語で表示を分け合う兄弟車種への導線（自社カニバリの役割分け）。主ページに一覧、もう一方に主ページへのリンク。価格は確認日に出典の在庫一覧で数えた車両価格 */
   family?: {
     /** 表の見出し（省略時は「グレード別」）。別車種への導線のときに使う */
@@ -124,6 +126,58 @@ export const MODEL_SEO: Record<string, ModelSeo> = {
     name: 'ツーリズモベローチェ800 LUSSO SCS',
     titleSuffix: '中古車価格帯と流通台数',
     usedNow: { min: 1580000, max: 1750000, count: 2, checkedAt: '2026-11-14', note: '価格は車両価格で、2台は2020年式（走行3,800km・支払総額1,800,000円）と年式不明・初度登録2025年（走行930km・支払総額1,599,800円）です。新車の実勢価格はカタログで3,450,000円（2台）です' },
+    official: {
+      text: '直列3気筒・798cm³（内径79×行程54.3mm）、最高出力81kW（110hp）／11,000rpm、最大トルク84Nm／8,500rpm、車両重量226kg（サイドバッグなし217kg・いずれも燃料を除く）、シート高830mm、燃料タンク21.5L、燃費5.5L／100km。車名の SCS は Smart Clutch System の略で、クラッチ操作を自動化し、クラッチレバーを握らずに発進できる機構です。2022年モデルの諸元表では SCS 2.0・クイックシフト MV EAS 3.0、現在の製品ページでは SCS 3.0・MV EAS 4.0 と記載されており、排気量・出力・トルクは同じです',
+      sources: [
+        { label: 'MV Agusta 公式 製品ページ（英語）', url: 'https://www.mvagusta.com/jp/en/product/turismo-veloce/lusso-scs' },
+        { label: '2022年モデル 諸元表（PDF・英語）', url: 'https://www.mvagusta.com/media/9949406d-5128-442e-a878-b11df7007f51/Turismo_Veloce_Lusso_SCS_my22_en.pdf' },
+      ],
+      checkedAt: '2027-01-01',
+    },
+  },
+  '11/34_1': {
+    official: {
+      text: '輸入元のピアッジオ グループ ジャパンは、2014年9月11日のお知らせで「カポノルド1200トラベルパック」を新しいデュアルパーパスモデルとして発表しました。希望小売価格は、現在残っている公式のお知らせに記載がありません',
+      sources: [
+        { label: 'ピアッジオ グループ ジャパン アプリリアのお知らせ（2014年）', url: 'https://www.piaggio.co.jp/aprilia/index_s0117.html' },
+      ],
+      checkedAt: '2027-01-01',
+    },
+  },
+  '4/73_54': {
+    newCar: {
+      text: 'メーカー希望小売価格は352,000円（税込・本体価格320,000円）です。公式サイトは「当モデルは生産を終了しており、在庫のみの販売」と案内しており、掲載は2021年モデルです',
+      descText: '新車は生産終了・在庫のみで、メーカー希望小売価格は352,000円（税込）です。',
+      sources: [
+        { label: 'カワサキ公式 Z125 PRO', url: 'https://www.kawasaki-motors.com/ja-jp/motorcycle/z/mini-naked/z125-pro' },
+      ],
+      checkedAt: '2027-01-01',
+    },
+    official: {
+      text: '2021年モデルは空冷単気筒・124cm³（56.0×50.6mm）、最高出力7.1kW（9.7PS）／8,000rpm、4速マニュアル、車両重量102kg、シート高780mm、燃料タンク7.4L。燃費は WMTC モード値54.2km/L（1名乗車時）、60km/h 定地燃費値50.0km/L（2名乗車時）です。免許は小型限定の普通二輪以上（AT限定は不可）が必要で、2025年4月1日施行の「新基準原付」には該当しません',
+      sources: [
+        { label: 'カワサキ公式 2021年モデルの諸元', url: 'https://www.kawasaki-motors.com/ja-jp/motorcycle/z/mini-naked/z125-pro/2021-z125-pro' },
+      ],
+      checkedAt: '2027-01-01',
+    },
+  },
+  '2/185_5': {
+    newCar: {
+      text: '発売当時のメーカー希望小売価格（税込）は、BOLT-C が977,400円、ABS 装備の BOLT-C（A）が1,028,160円（いずれも2015年3月10日発売）、60周年記念カラーの「BOLT CスペックABS 60th Anniversary」が1,060,560円（2016年3月1日発売・受注生産）です',
+      descText: '発売当時のメーカー希望小売価格は977,400円、ABS装備車は1,028,160円です。',
+      sources: [
+        { label: 'ヤマハ発動機 2015年2月5日発表', url: 'https://global.yamaha-motor.com/jp/news/2015/0205/bolt-c.html' },
+        { label: '同 2015年11月17日発表（60周年記念カラー）', url: 'https://global.yamaha-motor.com/jp/news/2015/1117/bolt-60th.html' },
+      ],
+      checkedAt: '2027-01-01',
+    },
+    official: {
+      text: '型式 EBL-VN04J、空冷V型2気筒・941cm³（85.0×83.0mm）、最高出力38kW（52PS）／5,500rpm、最大トルク80N・m／3,000rpm、車両重量247kg（ABS 装備車251kg）、シート高765mm、燃料タンク12L、燃費は WMTC モード値21.5km/L。標準の BOLT との違いとして、公式はハンドル・シート・フットレスト位置の変更、フロントフォークブーツ、リザーブタンク付きリアサスペンションを挙げています',
+      sources: [
+        { label: 'ヤマハ発動機 2015年2月5日発表', url: 'https://global.yamaha-motor.com/jp/news/2015/0205/bolt-c.html' },
+      ],
+      checkedAt: '2027-01-01',
+    },
   },
   '1/156_7': { name: 'フォルツァS（FORZA S）', titleSuffix: '中古車価格帯と流通台数', usedNow: { min: 219000, max: 440000, count: 3, checkedAt: '2026-11-04' } },
   '8/15_4': { name: 'スクランブラークラシック（Scrambler Classic）', titleSuffix: '中古車価格帯と流通台数', usedNow: { min: 568000, max: 658000, count: 2, checkedAt: '2026-11-04' } },
