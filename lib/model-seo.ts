@@ -179,6 +179,59 @@ export const MODEL_SEO: Record<string, ModelSeo> = {
       checkedAt: '2027-01-01',
     },
   },
+  // 2027-01-02 確認日の古い4車種を公式で再照合したときに、希望小売価格と諸元の行を追加
+  '2/43_8': {
+    newCar: {
+      text: 'メーカー希望小売価格は698,500円（MT-03 ABS・税込・本体価格635,000円）です',
+      descText: '新車のメーカー希望小売価格は698,500円（税込）です。',
+      sources: [{ label: 'ヤマハ公式 MT-03/MT-25 価格・仕様', url: 'https://www.yamaha-motor.co.jp/mc/lineup/mt-25/spec.html' }],
+      checkedAt: '2027-01-02',
+    },
+    official: {
+      text: '2027年モデルは型式 8BL-RH25J、水冷直列2気筒・320cm³（68.0×44.1mm）、最高出力31kW（42PS）／10,750rpm、最大トルク30N・m／9,000rpm、車両重量166kg、シート高780mm、燃料タンク14L。燃費は WMTC モード値26.4km/L（1名乗車時）、60km/h 定地燃費値41.6km/L（2名乗車時）です。同じページに掲載されている250ccクラスの MT-25 ABS は、メーカー希望小売価格が643,500円（税込）です',
+      sources: [{ label: 'ヤマハ公式 MT-03/MT-25 価格・仕様', url: 'https://www.yamaha-motor.co.jp/mc/lineup/mt-25/spec.html' }],
+      checkedAt: '2027-01-02',
+    },
+  },
+  '2/106_12': {
+    newCar: {
+      text: 'メーカー希望小売価格は726,000円（YZF-R3 ABS・税込・本体価格660,000円）です。200台限定の70th Anniversary Edition ABS は748,000円（税込）です',
+      descText: '新車のメーカー希望小売価格は726,000円（税込）です。',
+      sources: [{ label: 'ヤマハ公式 YZF-R3/YZF-R25 価格・仕様', url: 'https://www.yamaha-motor.co.jp/mc/lineup/yzf-r25/spec.html' }],
+      checkedAt: '2027-01-02',
+    },
+    official: {
+      text: '2026年モデルは型式 8BL-RH25J、水冷直列2気筒・320cm³（68.0×44.1mm）、最高出力31kW（42PS）／10,750rpm、最大トルク30N・m／9,000rpm、車両重量169kg、シート高780mm、燃料タンク14L。燃費は WMTC モード値26.4km/L（1名乗車時）、60km/h 定地燃費値41.6km/L（2名乗車時）です。同じページに掲載されている250ccクラスの YZF-R25 ABS は、メーカー希望小売価格が690,800円（税込）です',
+      sources: [{ label: 'ヤマハ公式 YZF-R3/YZF-R25 価格・仕様', url: 'https://www.yamaha-motor.co.jp/mc/lineup/yzf-r25/spec.html' }],
+      checkedAt: '2027-01-02',
+    },
+  },
+  '4/73_10': {
+    newCar: {
+      text: '2027年モデル（2026年11月14日発売）のメーカー希望小売価格は1,584,000円（税込・本体価格1,440,000円）です。Z1100 SE は1,760,000円（税込）です',
+      descText: '新車のメーカー希望小売価格は1,584,000円（税込）です（2027年モデル）。',
+      sources: [{ label: 'カワサキ公式 Z1100 2027年モデル', url: 'https://www.kawasaki-motors.com/ja-jp/motorcycle/z/supernaked/z1100/2027-z1100' }],
+      checkedAt: '2027-01-02',
+    },
+    official: {
+      text: '2027年モデルは型式 8BL-ZRT10G、水冷並列4気筒・1,098cm³（77.0×59.0mm）、最高出力100kW（136PS）／9,000rpm、最大トルク113N・m／7,600rpm、車両重量221kg、シート高815mm、燃料タンク17L（無鉛プレミアムガソリン）。燃費は WMTC モード値18.6km/L（1名乗車時）です',
+      sources: [{ label: 'カワサキ公式 Z1100 2027年モデル', url: 'https://www.kawasaki-motors.com/ja-jp/motorcycle/z/supernaked/z1100/2027-z1100' }],
+      checkedAt: '2027-01-02',
+    },
+  },
+  '4/999_141': {
+    newCar: {
+      text: '2027年モデル（2026年11月14日発売）のメーカー希望小売価格は1,760,000円（税込・本体価格1,600,000円）です。Z1100 は1,584,000円（税込）です',
+      descText: '新車のメーカー希望小売価格は1,760,000円（税込）です（2027年モデル）。',
+      sources: [{ label: 'カワサキ公式 Z1100 SE 2027年モデル', url: 'https://www.kawasaki-motors.com/ja-jp/motorcycle/z/supernaked/z1100/2027-z1100-se' }],
+      checkedAt: '2027-01-02',
+    },
+    official: {
+      text: '2027年モデルは型式 8BL-ZRT10G、水冷並列4気筒・1,098cm³（77.0×59.0mm）、最高出力100kW（136PS）／9,000rpm、最大トルク113N・m／7,600rpm、車両重量221kg、シート高815mm、燃料タンク17L（無鉛プレミアムガソリン）。燃費は WMTC モード値18.6km/L（1名乗車時）です',
+      sources: [{ label: 'カワサキ公式 Z1100 SE 2027年モデル', url: 'https://www.kawasaki-motors.com/ja-jp/motorcycle/z/supernaked/z1100/2027-z1100-se' }],
+      checkedAt: '2027-01-02',
+    },
+  },
   '1/156_7': { name: 'フォルツァS（FORZA S）', titleSuffix: '中古車価格帯と流通台数', usedNow: { min: 219000, max: 440000, count: 3, checkedAt: '2026-11-04' } },
   '8/15_4': { name: 'スクランブラークラシック（Scrambler Classic）', titleSuffix: '中古車価格帯と流通台数', usedNow: { min: 568000, max: 658000, count: 2, checkedAt: '2026-11-04' } },
   '1/128_4': {
