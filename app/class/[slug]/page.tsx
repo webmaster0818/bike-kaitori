@@ -4,6 +4,17 @@ import { allModels, CLASSES, classOf, modelSlug, makerSlug, spread, yen, SITE } 
 import { breadcrumb, itemListLd } from '@/lib/schema'
 import { pageMeta, fitDesc } from '@/lib/meta'
 
+/** 50cc以下だけに出す制度の情報。2027-01-02 に警察庁・総務省の資料を開いて確認した内容だけを書く */
+const KYOSOKU = { name: '警察庁「交通の方法に関する教則」', url: 'https://www.npa.go.jp/bureau/traffic/20261106kyousoku.pdf' }
+const NIRIN = { name: '警察庁 有識者検討会 報告書（令和5年12月）', url: 'https://www.npa.go.jp/bureau/traffic/council/nirinhoukokusho_002.pdf' }
+const RULES_50CC = [
+  { label: '新車の生産', value: '令和7年11月以降に製作される50cc以下（設計最高速度50km/h超）には新しい排ガス規制が適用されます。報告書は、適合する車両の開発が難しく、国内での生産・販売の継続が困難となる見込みと説明しています', src: NIRIN },
+  { label: '原付免許で運転できる車両', value: '総排気量50cc以下の二輪車。最高出力4.0kW以下なら125cc以下も含まれます（新基準原付）', src: KYOSOKU },
+  { label: '最高速度', value: '時速30キロメートル', src: KYOSOKU },
+  { label: '右折', value: '車両通行帯が3つ以上ある道路で、信号機などのある交差点は二段階右折（標識で小回りが指定された道路を除く）', src: KYOSOKU },
+  { label: '軽自動車税（年額）', value: '2,000円（標準税率）。4月1日時点の所有者に課税されます', src: { name: '総務省「自動車税・軽自動車税」', url: 'https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/149767_13.html' } },
+]
+
 export function generateStaticParams() {
   const used = new Set(allModels().map((m) => classOf(m)?.slug).filter(Boolean))
   return CLASSES.filter((c) => used.has(c.slug)).map((c) => ({ slug: c.slug }))
@@ -63,6 +74,29 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           買取業者の仕入れ意欲は在庫状況に左右されるため、まずこの数値をご確認ください。
         </p>
       </div>
+
+      {slug === '50cc' && (
+        <>
+          <h2>50ccバイクの新車の生産・免許・税金</h2>
+          <div className="scroll-x">
+            <table className="data">
+              <thead><tr><th style={{ width: '24%' }}>項目</th><th style={{ width: '48%' }}>内容</th><th>出典</th></tr></thead>
+              <tbody>
+                {RULES_50CC.map((r) => (
+                  <tr key={r.label}>
+                    <td>{r.label}</td>
+                    <td>{r.value}</td>
+                    <td><a href={r.src.url} rel="noopener noreferrer" target="_blank">{r.src.name}</a></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="note">
+            確認日 2027-01-02。125cc以下で原付免許の対象になる車両は<a href="/column/shin-kijun-gentsuki/">新基準原付とは</a>、維持費は<a href="/column/gentsuki-iji-hi/">原付の維持費</a>でご説明しています。
+          </p>
+        </>
+      )}
 
       <h2>流通台数が多い車種</h2>
       <div className="grid">

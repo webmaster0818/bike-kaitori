@@ -154,4 +154,57 @@ export const MAKER_FACTS: Record<string, MakerFacts> = {
       '※国内の正規輸入元は確認できていません。部品・整備の現在の対応は、販売店にご確認ください。',
     ],
   },
+  MVアグスタ: {
+    heading: 'MVアグスタ公式の現行ラインアップ（排気量・最高出力）',
+    rows: [
+      {
+        label: 'ブルターレ（4気筒）',
+        value: '1000 RS・1000 RR・1000 RR Assen（限定）は998cc・208hp。「Coming Soon」の表示の 1000・1000 RR は998cc・201hp、1000 ABT は998cc・208hp',
+        sourceName: 'MV Agusta 公式サイト（日本向け・英語）',
+        sourceUrl: 'https://www.mvagusta.com/jp/en',
+        checkedAt: '2027-01-02',
+      },
+      {
+        label: 'ブルターレ（3気筒）',
+        value: '800 は798cc・113hp。RR Ottantesimo（限定）は801cc・140hp',
+        sourceName: 'MV Agusta 公式サイト（日本向け・英語）',
+        sourceUrl: 'https://www.mvagusta.com/jp/en',
+        checkedAt: '2027-01-02',
+      },
+      {
+        label: 'ドラッグスター',
+        value: 'RR Ottantesimo（限定）のみで、801cc・140hp',
+        sourceName: 'MV Agusta 公式サイト（日本向け・英語）',
+        sourceUrl: 'https://www.mvagusta.com/jp/en',
+        checkedAt: '2027-01-02',
+      },
+      {
+        label: 'ツーリズモベローチェ',
+        value: 'R・Lusso SCS とも798cc・110hp',
+        sourceName: 'MV Agusta 公式サイト（日本向け・英語）',
+        sourceUrl: 'https://www.mvagusta.com/jp/en',
+        checkedAt: '2027-01-02',
+      },
+      {
+        label: 'F3',
+        value: 'R・RR は「Coming Soon」の表示で798cc・147hp。Competizione（限定）は798cc・160hp',
+        sourceName: 'MV Agusta 公式サイト（日本向け・英語）',
+        sourceUrl: 'https://www.mvagusta.com/jp/en',
+        checkedAt: '2027-01-02',
+      },
+      {
+        label: 'スーパーベローチェ',
+        value: 'S は「Coming Soon」の表示で798cc・147hp。98（限定）は798cc・147hp、1000 Serie Oro・1000 Ago（限定）は998cc・208hp',
+        sourceName: 'MV Agusta 公式サイト（日本向け・英語）',
+        sourceUrl: 'https://www.mvagusta.com/jp/en',
+        checkedAt: '2027-01-02',
+      },
+    ],
+    notes: [
+      '※上の流通台数の一覧にある F4・F4 1000R・F4 1078 RR・ブルターレ750S／910S／1090 R／1090 RR／800 RR・ドラッグスター800RC は、この現行ラインアップに名前がありません（2027年1月2日確認）。',
+      '※ラッシュ（Rush）とエンデューロベローチェ（Enduro Veloce）は、上の流通台数の一覧に車種がないため省いています。',
+      '※「限定」は公式サイトの Limited Edition、「Coming Soon」は発売前の表示です。日本での価格の記載は、このページにはありません。',
+      '※数値は現行モデルのものです。中古車は年式により諸元が異なるため、各車種ページと車両の書類でご確認ください。',
+    ],
+  },
 }
